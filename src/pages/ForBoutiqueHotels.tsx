@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Container } from "../components/ui/Container";
 import { Button } from "../components/ui/Button";
+import { newIdempotencyKey, submitIntake } from "../lib/intake";
 
 const questions = [
   {
@@ -43,14 +44,41 @@ const faqs = [
 export default function ForBoutiqueHotels() {
   const [url, setUrl] = useState("");
   const [email, setEmail] = useState("");
+  const [honeypot, setHoneypot] = useState("");
+  const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
+  const [error, setError] = useState("");
+  const [idempotencyKey, setIdempotencyKey] = useState(newIdempotencyKey);
 
-  const submitTeardown = (e: React.FormEvent) => {
+  const submitTeardown = async (e: React.FormEvent) => {
     e.preventDefault();
-    const subject = encodeURIComponent("Free Booking Page Teardown Request");
-    const body = encodeURIComponent(
-      `Hotel website / booking page: ${url}\nReply email: ${email}\n`
-    );
-    window.location.href = `mailto:Samir@mheax.com?subject=${subject}&body=${body}`;
+    if (status === "sending") return;
+    setStatus("sending");
+    setError("");
+
+    try {
+      const result = await submitIntake({
+        email,
+        website: url,
+        message: "Free booking page teardown request",
+        source: "for-boutique-hotels",
+        pageUrl: typeof window === "undefined" ? null : window.location.href,
+        honeypot,
+        idempotencyKey,
+      });
+
+      if (!result.ok) {
+        throw new Error(result.message || result.status);
+      }
+
+      setStatus("sent");
+      setUrl("");
+      setEmail("");
+      setHoneypot("");
+      setIdempotencyKey(newIdempotencyKey());
+    } catch {
+      setStatus("error");
+      setError("That didn't go through. Please try again, or email Samir@mheax.com.");
+    }
   };
 
   return (
@@ -275,32 +303,80 @@ export default function ForBoutiqueHotels() {
               </p>
             </div>
 
-            <form onSubmit={submitTeardown} className="flex flex-col gap-5">
-              <input
-                type="url"
-                required
-                placeholder="Link to your website or booking page"
-                value={url}
-                onChange={(e) => setUrl(e.target.value)}
-                className="border-b border-[var(--color-line)] bg-transparent py-3 text-sm text-[var(--color-paper)] outline-none placeholder:text-[var(--color-paper-dim)] focus:border-[var(--color-gold)]"
-              />
-              <input
-                type="email"
-                required
-                placeholder="Your email"
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
-                className="border-b border-[var(--color-line)] bg-transparent py-3 text-sm text-[var(--color-paper)] outline-none placeholder:text-[var(--color-paper-dim)] focus:border-[var(--color-gold)]"
-              />
-              <button
-                type="submit"
-                className="group mt-2 inline-flex w-fit items-center gap-2 rounded-full bg-[var(--color-gold)] px-6 py-3 text-sm font-medium text-[var(--color-ink)] transition-colors hover:bg-[var(--color-gold-soft)]"
-              >
-                <span>Request Your Free Teardown</span>
-                <span className="transition-transform duration-300 group-hover:translate-x-1">
-                  →
-                </span>
-              </button>
+            <form onSubmit={submitTeardown} className="flex flex-col gap-5" noValidate>
+              {status === "sent" ? (
+                <div className="border-t border-[var(--color-line)] pt-6" role="status">
+                  <p className="font-display text-2xl text-[var(--color-paper)]">
+                    Request received.
+                  </p>
+                  <p className="mt-3 text-sm leading-relaxed text-[var(--color-paper-dim)]">
+                    I'll send the teardown to your email. If it's easier, write directly to
+                    Samir@mheax.com.
+                  </p>
+                  <button
+                    type="button"
+                    onClick={() => setStatus("idle")}
+                    className="mt-6 text-sm text-[var(--color-gold)] hover:text-[var(--color-gold-soft)]"
+                  >
+                    Send another request
+                  </button>
+                </div>
+              ) : (
+                <>
+                  <input
+                    type="url"
+                    required
+                    placeholder="Link to your website or booking page"
+                    aria-label="Link to your website or booking page"
+                    value={url}
+                    onChange={(e) => setUrl(e.target.value)}
+                    className="border-b border-[var(--color-line)] bg-transparent py-3 text-sm text-[var(--color-paper)] outline-none placeholder:text-[var(--color-paper-dim)] focus:border-[var(--color-gold)]"
+                  />
+                  <input
+                    type="email"
+                    required
+                    placeholder="Your email"
+                    aria-label="Your email"
+                    autoComplete="email"
+                    value={email}
+                    onChange={(e) => setEmail(e.target.value)}
+                    className="border-b border-[var(--color-line)] bg-transparent py-3 text-sm text-[var(--color-paper)] outline-none placeholder:text-[var(--color-paper-dim)] focus:border-[var(--color-gold)]"
+                  />
+
+                  {/* A bot fills every field it can see. A person never sees this. */}
+                  <div className="hidden" aria-hidden="true">
+                    <label>
+                      Phone
+                      <input
+                        type="text"
+                        tabIndex={-1}
+                        autoComplete="off"
+                        value={honeypot}
+                        onChange={(e) => setHoneypot(e.target.value)}
+                      />
+                    </label>
+                  </div>
+
+                  <button
+                    type="submit"
+                    disabled={status === "sending"}
+                    className="group mt-2 inline-flex w-fit items-center gap-2 rounded-full bg-[var(--color-gold)] px-6 py-3 text-sm font-medium text-[var(--color-ink)] transition-colors hover:bg-[var(--color-gold-soft)] disabled:cursor-wait disabled:opacity-70"
+                  >
+                    <span>
+                      {status === "sending" ? "Sending…" : "Request Your Free Teardown"}
+                    </span>
+                    <span className="transition-transform duration-300 group-hover:translate-x-1">
+                      →
+                    </span>
+                  </button>
+
+                  {status === "error" && (
+                    <p className="text-sm leading-relaxed text-red-400" role="alert">
+                      {error}
+                    </p>
+                  )}
+                </>
+              )}
             </form>
           </div>
         </Container>

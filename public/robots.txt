@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mheax.com/sitemap.xml
+Sitemap: https://www.mheax.com/sitemap.xml
