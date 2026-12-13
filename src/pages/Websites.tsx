@@ -6,7 +6,7 @@ import { SectionHeading } from "../components/ui/SectionHeading";
 const audiences = [
   {
     title: "Immigration law firms",
-    body: "Family petitions, removal defense, employment visas, humanitarian cases. The site routes each visitor to the right consultation through a pre-screening intake instead of dropping them in a generic inbox.",
+    body: "Family petitions, removal defense, employment visas, humanitarian cases. The page asks three questions and sends the visitor to the right consultation — not a generic inbox.",
     primary: true,
   },
   {
@@ -33,7 +33,7 @@ const included = [
 
 const packages = [
   {
-    name: "The $500 pilot",
+    name: "The $500 page",
     price: "$500",
     listPrice: "$500",
     duration: "3 days",
@@ -55,7 +55,7 @@ const packages = [
     duration: "2 weeks",
     description: "The whole page, start to finish. More words, more pages, more time.",
     items: [
-      "Everything in the pilot",
+      "Everything in the $500 page",
       "More words and more pages",
       "Google Analytics",
       "Email alerts",
@@ -143,7 +143,7 @@ export default function Websites() {
     <div className="pb-28 pt-36 md:pt-44">
       <Container>
         <p className="mb-5 text-xs font-medium uppercase tracking-[0.25em] text-[var(--color-gold)]">
-          Independent web studio
+          Websites — one page, $500
         </p>
         <h1 className="max-w-4xl font-display text-4xl font-medium leading-[1.08] text-balance text-[var(--color-paper)] sm:text-5xl md:text-6xl">
           One page that brings you calls.
@@ -152,10 +152,13 @@ export default function Websites() {
           I build one page for your firm. Three easy questions. A real time for the call. Live in 3
           days. $500. You see it first — if you do not like it, you do not pay.
         </p>
+        <p className="mt-4 text-sm font-medium text-[var(--color-gold)]">
+          One missed client costs more than the page.
+        </p>
 
         <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center">
           <Button to="/#contact" variant="primary">
-            Send me my page
+            Send my page
           </Button>
           <Button to="/work" variant="secondary">
             See the work
@@ -211,9 +214,9 @@ export default function Websites() {
 
         <section id="packages" className="mt-24 border-t border-[var(--color-line)] pt-16">
           <SectionHeading
-            eyebrow="Packages"
+            eyebrow="Prices"
             title="Pick the smallest version that does the job."
-            supporting="Start with the $500 pilot — 72 hours, and you see it before you pay. Most projects then move to the 14-Day Page."
+            supporting="Start with the $500 page. You see it before you pay. If you want more later, the full page is $1,500."
           />
           <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
             {packages.map((pkg) => (
@@ -227,7 +230,7 @@ export default function Websites() {
               >
                 {(pkg.featured || pkg.pilot) && (
                   <span className="mb-4 w-fit rounded-full bg-[var(--color-gold)] px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-[var(--color-ink)]">
-                    {pkg.pilot ? "Start here" : "Most popular"}
+                    {pkg.pilot ? "Start here" : "Next step"}
                   </span>
                 )}
                 <h3 className="font-display text-2xl font-medium text-[var(--color-paper)]">{pkg.name}</h3>
@@ -247,7 +250,7 @@ export default function Websites() {
                 </ul>
                 <div className="mt-8">
                   <Button to="/#contact" variant={pkg.featured ? "primary" : "secondary"} className="w-full justify-center">
-                    Start a project
+                    Start my page
                   </Button>
                 </div>
               </div>
@@ -278,9 +281,9 @@ export default function Websites() {
 
         <section className="mt-24 border-t border-[var(--color-line)] pt-16">
           <SectionHeading
-            eyebrow="Process"
-            title="From brief to launch in 2–3 weeks."
-            supporting="A short, fixed process. You always know what is happening and what is next."
+            eyebrow="How it works"
+            title="Three steps. Three days."
+            supporting="No meetings. No long forms. No contract. You see the page before you pay."
           />
           <div className="mt-12 flex flex-col">
             {steps.map((step) => (
@@ -299,8 +302,8 @@ export default function Websites() {
         <section className="mt-24 border-t border-[var(--color-line)] pt-16">
           <SectionHeading
             eyebrow="Questions"
-            title="The things worth asking before you hire anyone."
-            supporting="If yours is not here, email Samir@mheax.com — I answer during EU hours."
+            title="What people ask before they say yes."
+            supporting="If yours is not here, email Samir@mheax.com. I answer from Cairo — you get it before your morning."
           />
           <div className="mt-10 max-w-3xl">
             {faqs.map((item) => (
@@ -317,13 +320,13 @@ export default function Websites() {
 
         <section className="mt-24 border-t border-[var(--color-line)] pt-16 text-center">
           <h2 className="mx-auto max-w-3xl font-display text-3xl font-medium leading-tight text-balance text-[var(--color-paper)] sm:text-4xl md:text-5xl">
-            Have a site that should be bringing in more work?
+            Send your page. I&apos;ll send back the first thing I would change.
           </h2>
           <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-[var(--color-paper-dim)]">
-            Send the URL. I will send a free 60-second teardown with the first changes I would make.
+            One message. One fix. No charge. If it makes sense, the page is $500 and live in 3 days.
           </p>
           <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
-            <Button to="/#contact" variant="primary">Get a free teardown</Button>
+            <Button to="/#contact" variant="primary">Send my page</Button>
             <Button to="/work" variant="secondary">See the work</Button>
           </div>
         </section>

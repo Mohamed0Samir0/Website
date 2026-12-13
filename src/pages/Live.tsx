@@ -14,25 +14,25 @@ interface Demo {
 
 const demos: Demo[] = [
   {
-    name: "Case Path Finder",
-    decision: "Immigration consultation",
-    body: "Three questions route the visitor to the right consultation and a named slot. English, LTR.",
+    name: "Immigration page",
+    decision: "Consultation page",
+    body: "Three questions, then a real time for the call. English, left to right.",
     href: "/live/immigration-case-path",
     internal: true,
     badge: "EN",
   },
   {
-    name: "Intake عربي",
-    decision: "Arabic-first intake",
-    body: "The same three questions in Arabic, right-to-left, ending on WhatsApp and a named slot.",
+    name: "Arabic page",
+    decision: "Arabic-first",
+    body: "The same three questions in Arabic, right to left, ending on WhatsApp and a real time.",
     href: "/live/arabic-intake",
     internal: true,
     badge: "AR",
   },
   {
-    name: "Freight Quote",
+    name: "Freight quote",
     decision: "Quote request",
-    body: "Mode, route, Incoterm and HS code — a quote request that ends in a reference number.",
+    body: "Mode, route, weight and cargo — a quote request that ends in a reference number.",
     href: "/live/freight-quote",
     internal: true,
     badge: "EN",
@@ -40,7 +40,7 @@ const demos: Demo[] = [
   {
     name: "Alder House Inn",
     decision: "Direct booking",
-    body: "Rooms, availability and a direct booking path built around the stay, not the OTA tab.",
+    body: "Rooms, dates and a direct booking path — without the OTA tab.",
     href: "https://alder.mheax.com/",
     internal: false,
     badge: "EN",
@@ -49,9 +49,9 @@ const demos: Demo[] = [
 
 export default function Live() {
   useSeo({
-    title: "Live demos — intakes, quote flows and booking paths | M.Heax",
+    title: "Live demos — click one, pick a time | M.Heax",
     description:
-      "Four working demos you can click: an immigration consultation intake in English and Arabic, a freight quote flow, and a boutique inn booking path. Self-initiated builds, not client work.",
+      "Four working pages: an immigration consultation page in English and Arabic, a freight quote, and a hotel booking. Click one, answer three questions, get a reference number.",
     path: "/live",
   });
 
@@ -62,12 +62,12 @@ export default function Live() {
           Live demos
         </p>
         <h1 className="max-w-4xl font-display text-4xl font-medium leading-[1.08] text-balance text-[var(--color-paper)] sm:text-5xl md:text-6xl">
-          Click the intake, not a screenshot.
+          Click it. Pick a time. Get a reference.
         </h1>
         <p className="mt-8 max-w-2xl text-lg leading-relaxed text-[var(--color-paper-dim)] md:text-xl">
-          Each demo is the same build system pointed at a different decision: a consultation, a
-          quote, or a booking. They are self-initiated builds — not paid client engagements — so you
-          are judging the work itself, not a testimonial.
+          Four working pages. Open one, answer three questions, pick a time. You get a reference
+          number at the end. These are my own builds — not client work — so you are judging the page,
+          not a testimonial.
         </p>
 
         <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2">

@@ -30,9 +30,9 @@ const routes = {
     image: DEFAULT_IMAGE,
   },
   "/live": {
-    title: "Live demos — intakes, quote flows and booking paths | M.Heax",
+    title: "Live demos — click one, pick a time | M.Heax",
     description:
-      "Click the intake, not a screenshot. Four working demos covering a consultation, a quote and a booking — including the Arabic-first version for immigration firms.",
+      "Four working pages: an immigration consultation page in English and Arabic, a freight quote, and a hotel booking. Click one, answer three questions, get a reference number.",
     image: DEFAULT_IMAGE,
   },
   "/live/immigration-case-path": {
