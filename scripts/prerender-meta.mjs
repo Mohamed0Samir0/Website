@@ -68,8 +68,8 @@ const routes = {
   "/engine": {
     title: "The engine — the system this site runs on | M.Heax",
     description:
-      "M.Heax runs on the same system it builds for clients: sourcing, verification, a Postgres send queue, reply classification and intake routing. Live numbers, no screenshots.",
-    image: `${SITE}/images/work/immigration-case-path.jpg`,
+      "The CRM, the queue, the inbox and the intake behind M.Heax, with real screens and numbers read live from Postgres. Names blurred, numbers unchanged.",
+    image: `${SITE}/images/engine/crm-pipeline.jpg`,
   },
   "/websites": {
     title: "Websites — one page, $500, live in 3 days | M.Heax",

@@ -23,7 +23,7 @@ const steps = [
   {
     number: "01",
     title: "Source",
-    body: "Leads come from Maps exports, pasted rows or a paid enrichment file. One shape in, whatever the source.",
+    body: "Leads come from Maps exports, pasted rows, or a paid enrichment file. One shape in, whatever the source.",
   },
   {
     number: "02",
@@ -38,17 +38,41 @@ const steps = [
   {
     number: "04",
     title: "Send",
-    body: "One atomic Postgres function claims the batch, picks the mailbox and applies the daily cap — so two runs can never double-send.",
+    body: "One Postgres function claims the batch, picks the mailbox and applies the daily cap, so two runs can never double-send.",
   },
   {
     number: "05",
     title: "Catch the reply",
-    body: "The inbox poller reads only real replies to real sends, plus bounces and one-click opt-outs. Everything else is noise and is dropped.",
+    body: "The inbox poller keeps only real replies to real sends, plus bounces and one-click opt-outs. The rest is noise and is dropped.",
   },
   {
     number: "06",
     title: "Tell me",
-    body: "A reply, a lead or a dead engine produces an alert. The system is not allowed to fail quietly.",
+    body: "A reply, a lead, or a dead engine sends an alert to email and Telegram. The system is not allowed to fail quietly.",
+  },
+];
+
+const shots = [
+  {
+    src: "/images/engine/crm-contacts.jpg",
+    label: "The list",
+    title: "851 contacts, checked before anything is sent.",
+    body: "Every row has a niche, a source and a channel. Names and emails are blurred here; the count is not.",
+    alt: "CRM contacts screen showing 851 firms with niche, status and source",
+  },
+  {
+    src: "/images/engine/crm-pipeline.jpg",
+    label: "The pipeline",
+    title: "A reply becomes a deal, not a note in an inbox.",
+    body: "One active deal at $500, sitting in the stage it belongs to. If nobody follows up, the board shows it.",
+    alt: "CRM dashboard showing pipeline value of $500 and the stage distribution",
+  },
+  {
+    src: "/images/engine/crm-imports.jpg",
+    label: "The list intake",
+    title: "1,452 rows imported. 0 skipped, 0 failed.",
+    body: "Every list lands with a row count, so a broken import cannot look like an empty pipeline.",
+    alt: "CRM imports screen showing four completed import batches",
   },
 ];
 
@@ -61,7 +85,7 @@ export default function Engine() {
   useSeo({
     title: "The engine — the system this site runs on | M.Heax",
     description:
-      "M.Heax runs on the same system it builds for clients: lead sourcing, verification, sequencing, a Postgres send queue, reply classification and intake routing. Here are the live numbers.",
+      "The CRM, the queue, the inbox and the intake behind M.Heax, with real screens and numbers read live from Postgres. Names blurred, numbers unchanged.",
     path: "/engine",
   });
 
@@ -110,14 +134,14 @@ export default function Engine() {
           This site runs on the system I sell.
         </h1>
         <p className="mt-8 max-w-2xl text-lg leading-relaxed text-[var(--color-paper-dim)] md:text-xl">
-          I do not have a client logo wall yet. What I have is the machine: a CRM, a send queue, an
-          inbox poller, an intake and the alerts around them — running on my own pipeline, every day,
-          with the numbers on this page read live from Postgres.
+          No client logo wall yet. What I have is the machine: a list, a send queue, an inbox, an
+          intake, and the alerts around them. It runs on my own pipeline every day. The numbers below
+          are read from the database when this page loads.
         </p>
 
         <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center">
-          <Button to="/for-ai-automation" variant="primary">
-            See the automation offer
+          <Button to="/for-immigration-law" variant="primary">
+            See the $500 page
           </Button>
           <Button to="/live" variant="secondary">
             Open a demo
@@ -154,9 +178,50 @@ export default function Engine() {
           {stats && stats.page_views > 20 && (
             <p className="mt-8 text-xs leading-relaxed text-[var(--color-paper-dim)]">
               {n(stats.page_views)} page views logged in the same database, {n(stats.page_views_30d)}{" "}
-              in the last 30 days — first-party, no third-party analytics script.
+              in the last 30 days. First-party, no third-party analytics script.
             </p>
           )}
+        </section>
+
+        <section className="mt-24 border-t border-[var(--color-line)] pt-16">
+          <p className="mb-4 text-xs font-medium uppercase tracking-[0.25em] text-[var(--color-gold)]">
+            Inside the engine
+          </p>
+          <h2 className="max-w-3xl font-display text-3xl font-medium leading-[1.15] text-balance text-[var(--color-paper)] sm:text-4xl">
+            The screens behind the numbers.
+          </h2>
+          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[var(--color-paper-dim)]">
+            Real screens from my own CRM. Names, emails and phone numbers are blurred. The numbers
+            are unchanged, including the ones that are not flattering.
+          </p>
+
+          <div className="mt-12 space-y-16">
+            {shots.map((shot) => (
+              <figure key={shot.src}>
+                <div className="overflow-hidden rounded-xl border border-[var(--color-line)] bg-[var(--color-ink-soft)]">
+                  <img
+                    src={shot.src}
+                    alt={shot.alt}
+                    loading="lazy"
+                    className="block w-full"
+                  />
+                </div>
+                <figcaption className="mt-5 grid grid-cols-1 gap-3 md:grid-cols-[200px_1fr] md:items-start md:gap-8">
+                  <p className="text-[10px] font-medium uppercase tracking-[0.2em] text-[var(--color-gold)]">
+                    {shot.label}
+                  </p>
+                  <div>
+                    <h3 className="font-display text-2xl font-medium leading-snug text-[var(--color-paper)]">
+                      {shot.title}
+                    </h3>
+                    <p className="mt-2 max-w-2xl text-sm leading-relaxed text-[var(--color-paper-dim)]">
+                      {shot.body}
+                    </p>
+                  </div>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
         </section>
 
         <section className="mt-24 border-t border-[var(--color-line)] pt-16">
@@ -190,8 +255,8 @@ export default function Engine() {
               </p>
               <ul className="space-y-3 text-sm leading-relaxed text-[var(--color-paper-dim)]">
                 <li>— The intake on this site is the same function a client gets, not a mockup.</li>
-                <li>— The send queue holds daily caps and send windows in Postgres, not in a workflow.</li>
-                <li>— Replies, bounces and opt-outs are separated before anyone reads the inbox.</li>
+                <li>— Daily caps and send windows live in Postgres, not in a workflow someone edits.</li>
+                <li>— Replies, bounces and opt-outs are separated before anyone reads an inbox.</li>
                 <li>— Every number above survives a restart, a redeploy and a closed laptop.</li>
               </ul>
             </div>
@@ -200,12 +265,12 @@ export default function Engine() {
                 What it does not prove
               </p>
               <ul className="space-y-3 text-sm leading-relaxed text-[var(--color-paper-dim)]">
-                <li>— That a firm has paid for it yet. No client case study exists — that is the honest gap.</li>
+                <li>— That a firm has paid for it yet. There is no client case study, and that is the honest gap.</li>
                 <li>— That cold email fixes a weak offer. It moves the problem faster, nothing more.</li>
                 <li>— That your pipeline will look like mine. Yours starts with your list and your market.</li>
               </ul>
               <p className="mt-6 text-sm leading-relaxed text-[var(--color-paper-dim)]">
-                The first two firms get the founding rate and become the real case study — before and
+                The first three firms get the $500 page and become the first case study — before and
                 after, with the numbers.
               </p>
             </div>
@@ -214,11 +279,11 @@ export default function Engine() {
 
         <div className="mt-16 flex flex-col items-start justify-between gap-6 border-t border-[var(--color-line)] pt-10 md:flex-row md:items-center">
           <p className="max-w-xl text-base leading-relaxed text-[var(--color-paper-dim)]">
-            If you want the same engine pointed at your enquiries, the first step is a map of where a
-            ready client stops moving.
+            If you want this pointed at your firm, start with the page. It is the smallest piece of
+            the system, and you see it before you pay.
           </p>
-          <Button to="/for-ai-automation" variant="primary">
-            See how a build runs
+          <Button to="/for-immigration-law" variant="primary">
+            See the $500 page
           </Button>
         </div>
       </Container>
