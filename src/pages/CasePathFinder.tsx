@@ -91,9 +91,9 @@ const recommendations: Record<string, { title: string; duration: string; reason:
 
 export default function CasePathFinder() {
   useSeo({
-    title: "Immigration consultation intake — live demo | M.Heax",
+    title: "Immigration consultation page — live demo | M.Heax",
     description:
-      "A three-question pre-screening intake that routes a visitor to the right consultation and a named slot, instead of a generic contact form.",
+      "Three questions that pick the right consultation and a real time, instead of a generic contact form.",
     path: "/live/immigration-case-path",
   });
 
@@ -193,13 +193,13 @@ export default function CasePathFinder() {
               A ready client should not have to call to find out if you can help.
             </h1>
             <p className="mt-7 max-w-lg text-lg leading-relaxed text-[var(--color-paper-dim)]">
-              This is the intake page I build for immigration firms. Three questions route the
-              visitor to the right consultation, then a real slot — not a generic contact form.
+              This is the page I build for immigration firms. Three questions pick the right
+              consultation, then a real time — not a generic contact form.
             </p>
 
             <div className="mt-10 space-y-4 border-t border-[var(--color-line)] pt-8">
               {[
-                ["Routing", "The answer changes the consultation, not just the email."],
+                ["The right call", "The answer changes the consultation, not just the email."],
                 ["A real next step", "A named slot beats “we will get back to you”."],
                 ["Mobile-first", "Most searches happen on a phone, after hours."],
               ].map(([title, body]) => (
@@ -229,7 +229,7 @@ export default function CasePathFinder() {
                   <span className="h-2 w-2 rounded-full bg-[#3f3a33]" />
                 </div>
                 <p className="text-[10px] uppercase tracking-[0.2em] text-[var(--color-paper-dim)]">
-                  Consultation intake
+                  Consultation page
                 </p>
               </div>
 

@@ -36,15 +36,15 @@ const routes = {
     image: DEFAULT_IMAGE,
   },
   "/live/immigration-case-path": {
-    title: "Immigration consultation intake — live demo | M.Heax",
+    title: "Immigration consultation page — live demo | M.Heax",
     description:
-      "A three-question pre-screening intake that routes a visitor to the right consultation and a named slot, instead of a generic contact form.",
+      "Three questions that pick the right consultation and a real time, instead of a generic contact form.",
     image: DEFAULT_IMAGE,
   },
   "/live/arabic-intake": {
-    title: "Arabic-first immigration intake — live demo | M.Heax",
+    title: "Arabic-first consultation page — live demo | M.Heax",
     description:
-      "Right-to-left, Arabic-first consultation intake: three questions, a named slot, and WhatsApp as the reply channel. Built for US firms with Arabic-speaking clients.",
+      "A right-to-left, Arabic-first consultation page for immigration firms: three questions, a real time, and WhatsApp as the reply channel. Live demo by M.Heax.",
     image: DEFAULT_IMAGE,
   },
   "/live/freight-quote": {

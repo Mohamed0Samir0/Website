@@ -78,35 +78,37 @@ export default function Manifesto() {
         </div>
 
         <div className="mt-20 border-t border-[var(--color-line)] pt-10">
-          <p className="text-xs font-medium uppercase tracking-[0.2em] text-[var(--color-gold)]">
-            What this means in practice
-          </p>
-          <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-3">
-            <div className="border border-[var(--color-line)] p-5">
-              <p className="text-sm font-medium text-[var(--color-paper)]">No templates</p>
-              <p className="mt-2 text-sm leading-relaxed text-[var(--color-paper-dim)]">
-                Every build starts from the customer and the offer, not a theme with the logo swapped.
-              </p>
-            </div>
-            <div className="border border-[var(--color-line)] p-5">
-              <p className="text-sm font-medium text-[var(--color-paper)]">No vanity redesigns</p>
-              <p className="mt-2 text-sm leading-relaxed text-[var(--color-paper-dim)]">
-                If the current site works and one page doesn't, fix the page. Don't rebuild for the sake of it.
-              </p>
-            </div>
-            <div className="border border-[var(--color-line)] p-5">
-              <p className="text-sm font-medium text-[var(--color-paper)]">No lead-count promises</p>
-              <p className="mt-2 text-sm leading-relaxed text-[var(--color-paper-dim)]">
-                I guarantee the build, the copy, the date, and the follow-through. Traffic is a separate job.
-              </p>
+            <p className="text-xs font-medium uppercase tracking-[0.2em] text-[var(--color-gold)]">
+              What this means in practice
+            </p>
+            <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-3">
+              <div className="border border-[var(--color-line)] p-5">
+                <p className="text-sm font-medium text-[var(--color-paper)]">No templates</p>
+                <p className="mt-2 text-sm leading-relaxed text-[var(--color-paper-dim)]">
+                  Every build starts from the customer and the offer, not a theme with the logo swapped.
+                </p>
+              </div>
+              <div className="border border-[var(--color-line)] p-5">
+                <p className="text-sm font-medium text-[var(--color-paper)]">No vanity redesigns</p>
+                <p className="mt-2 text-sm leading-relaxed text-[var(--color-paper-dim)]">
+                  If the current site works and one page does not, fix the page. Do not rebuild for the
+                  sake of it.
+                </p>
+              </div>
+              <div className="border border-[var(--color-line)] p-5">
+                <p className="text-sm font-medium text-[var(--color-paper)]">No lead-count promises</p>
+                <p className="mt-2 text-sm leading-relaxed text-[var(--color-paper-dim)]">
+                  You see the page before you pay. I promise the page, the words and the date. Traffic
+                  is a separate job.
+                </p>
+              </div>
             </div>
           </div>
-        </div>
 
-        <div className="mt-16 flex flex-col gap-4 sm:flex-row">
-          <Button to="/work" variant="primary">See the work</Button>
-          <Button to="/#contact" variant="secondary">Start a project</Button>
-        </div>
+          <div className="mt-16 flex flex-col gap-4 sm:flex-row">
+            <Button to="/for-immigration-law" variant="primary">See the $500 page</Button>
+            <Button to="/live" variant="secondary">Open a demo</Button>
+          </div>
       </Container>
     </div>
   );

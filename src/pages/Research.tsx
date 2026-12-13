@@ -9,7 +9,7 @@ const findings = [
   },
   {
     title: "The form asks for too much",
-    body: "Eight fields before a callback is a test, not an intake. Most people leave before the third field — especially someone with a court date.",
+    body: "Eight fields before a callback is a test, not a welcome. Most people leave before the third field — especially someone with a court date.",
   },
   {
     title: "Practice areas don't route anyone",
@@ -43,8 +43,8 @@ export default function Research() {
           The 9pm gap: why immigration firm websites lose the ready client.
         </h1>
         <p className="mt-8 max-w-2xl text-lg leading-relaxed text-[var(--color-paper-dim)] md:text-xl">
-          A review of immigration firm websites across the US, UK and Canada — plus the intake patterns
-          behind the demo builds. The same five gaps showed up again and again.
+          A review of immigration firm websites across the US, UK and Canada — plus the patterns behind
+          the demo builds. The same five gaps showed up again and again.
         </p>
 
         <div className="mt-12 border-l-2 border-[var(--color-gold)] pl-6">
@@ -101,13 +101,13 @@ export default function Research() {
         </div>
 
         <div className="mt-16 flex flex-col gap-4 sm:flex-row">
-          <Button to="/for-immigration-law" variant="primary">See the immigration offer</Button>
-          <Button href="https://rivano.mheax.com/" target="_blank" variant="secondary">Run the intake demo</Button>
+          <Button to="/for-immigration-law" variant="primary">See the $500 page</Button>
+          <Button href="https://rivano.mheax.com/" target="_blank" variant="secondary">Open the demo</Button>
         </div>
 
         <p className="mt-10 text-xs leading-relaxed text-[var(--color-paper-dim)]">
-          Method: a review of publicly visible immigration firm websites and intake paths, plus the
-          patterns from the demo builds. No firm is named. The point is the pattern, not any one site.
+          Method: a review of publicly visible immigration firm websites and forms, plus the patterns
+          from the demo builds. No firm is named. The point is the pattern, not any one site.
         </p>
       </Container>
     </div>

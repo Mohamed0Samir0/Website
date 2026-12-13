@@ -39,7 +39,7 @@ export default function Archive() {
         </h1>
         <p className="mt-7 max-w-2xl text-lg leading-relaxed text-[var(--color-paper-dim)] md:text-xl">
           These are strategy and design explorations, not paid client engagements. They show how the
-          thinking works outside immigration law. The current client work and live demos are on the{" "}
+          thinking works outside immigration law. The four live demos are on the{" "}
           <a href="/work" className="text-[var(--color-paper)] underline decoration-[var(--color-gold)] underline-offset-4">
             work page
           </a>
@@ -47,7 +47,7 @@ export default function Archive() {
         </p>
         <div className="mt-10">
           <Button to="/work" variant="secondary">
-            Back to client work
+            Back to the demos
           </Button>
         </div>
       </Container>

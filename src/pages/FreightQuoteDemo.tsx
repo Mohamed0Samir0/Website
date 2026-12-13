@@ -186,7 +186,7 @@ export default function FreightQuoteDemo() {
 
             <div className="mt-10 space-y-4 border-t border-[var(--color-line)] pt-8">
               {[
-                ["Structured intake", "Origin, destination, Incoterm and HS code in one flow."],
+                ["The whole quote", "Origin, destination, Incoterm and HS code in one flow."],
                 ["A reference number", "The shipper gets a real reference, not “we will reply”."],
                 ["Built for ops", "DG, temperature and insurance are fields, not footnotes."],
               ].map(([title, body]) => (

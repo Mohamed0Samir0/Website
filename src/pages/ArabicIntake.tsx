@@ -38,9 +38,9 @@ const pill =
 
 export default function ArabicIntake() {
   useSeo({
-    title: "Arabic-first immigration intake — live demo | M.Heax",
+    title: "Arabic-first consultation page — live demo | M.Heax",
     description:
-      "A right-to-left, Arabic-first consultation intake for immigration firms: three questions, a named slot, and WhatsApp as the reply channel. Live demo by M.Heax.",
+      "A right-to-left, Arabic-first consultation page for immigration firms: three questions, a real time, and WhatsApp as the reply channel. Live demo by M.Heax.",
     path: "/live/arabic-intake",
   });
 
@@ -414,9 +414,8 @@ export default function ArabicIntake() {
 
         <div className="mt-14 flex flex-col items-start justify-between gap-6 border-t border-[var(--color-line)] pt-10 md:flex-row md:items-center">
           <p className="max-w-xl text-sm leading-relaxed text-[var(--color-paper-dim)]">
-            This is a demo build by M.Heax, not a client engagement. The Arabic intake is the same
-            three-question structure as the English one — same routing, same slot, different first
-            language.
+            This is a demo build by M.Heax, not a client engagement. The Arabic page is the same
+            three-question structure as the English one — same result, different first language.
           </p>
           <Link
             to="/for-immigration-law"
