@@ -20,12 +20,12 @@ export function Hero() {
             M.Heax — Independent Web Studio
           </p>
           <h1 className="font-display text-4xl font-medium leading-[1.08] text-balance text-[var(--color-paper)] sm:text-5xl md:text-6xl lg:text-[4.2rem]">
-            Websites, product demos, and the systems behind them.
+            A simple page that brings you calls.
           </h1>
           <p className="mt-8 max-w-2xl text-lg leading-relaxed text-[var(--color-paper-dim)] md:text-xl">
-            I design, write, and build conversion-focused websites for businesses where one customer
-            is worth thousands — plus the intake, booking, and AI automation that keeps them working.
-            One person, from research to launch.
+            I build one page for your firm. It asks three easy questions. Then it gives the person a
+            real time to talk to you. Live in 3 days. $400. You see it first — if you do not like it,
+            you do not pay.
           </p>
 
           <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center">

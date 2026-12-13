@@ -177,10 +177,10 @@ export default function CasePathFinder() {
         <div className="mb-10 flex flex-wrap items-center justify-between gap-4">
           <div>
             <p className="text-xs font-medium uppercase tracking-[0.25em] text-[var(--color-gold)]">
-              Live demo · Immigration intake
+              Live demo · Immigration page
             </p>
             <p className="mt-2 text-sm text-[var(--color-paper-dim)]">
-              A working demo of the 14-Day Booking Page.
+              This is the page I build. Three easy questions, then a real time for the call.
             </p>
           </div>
           <Button to="/for-immigration-law" variant="ghost">

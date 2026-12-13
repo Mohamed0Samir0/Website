@@ -16,7 +16,7 @@ export default function Home() {
   useSeo({
     title: "M.Heax — websites, demos & AI automation for firms that sell trust",
     description:
-      "One page, a three-question intake and a booking slot — live in 72 hours for $400. You see it on staging before you pay. Websites and automation for immigration firms.",
+      "One page. Three easy questions. A real time for the call. Live in 3 days for $400. You see it first — if you do not like it, you pay nothing.",
     path: "/",
   });
 

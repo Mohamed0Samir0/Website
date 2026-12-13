@@ -22,67 +22,65 @@ const audiences = [
 ];
 
 const included = [
-  "5–7 pages, written and structured around one action",
-  "Conversion copy — research, positioning, headlines, CTAs",
-  "Custom design, responsive on real phones",
-  "Build on React / Next.js or Framer — you own the site",
-  "Estimate, booking, or consultation form",
-  "SEO basics, analytics, and a launch checklist",
-  "Two revision rounds and 30 days of support",
-  "One person, one point of contact, fixed price",
+  "One page, short and clear",
+  "Every word written for you",
+  "Three easy questions",
+  "A real time for the call",
+  "Your answers come by email",
+  "Works on a phone",
+  "You own the page",
 ];
 
 const packages = [
   {
-    name: "The 72-Hour Pilot",
+    name: "The $400 pilot",
     price: "$400",
     listPrice: "$400",
-    duration: "72 hours",
-    description: "One page, one three-question intake, one booking link. You see it on staging before you pay.",
+    duration: "3 days",
+    description: "One page, three easy questions, and real times for calls. You see it before you pay.",
     items: [
-      "One page, written and built",
-      "3-question intake with routing",
-      "Booking link or a named slot",
-      "Wired to a demo inbox",
-      "First three firms only",
+      "One page, short and clear",
+      "Three easy questions",
+      "A real time for the call",
+      "Answers come to your email",
+      "First three firms",
     ],
     featured: false,
     pilot: true,
   },
   {
-    name: "The 14-Day Page",
+    name: "The full page",
     price: "$1,500",
     listPrice: "$1,500",
-    duration: "14 days, guaranteed",
-    description: "One page, one form, one action: a booked call, estimate, or consultation.",
+    duration: "2 weeks",
+    description: "The whole page, start to finish. More words, more pages, more time.",
     items: [
-      "1 page + booking / estimate form",
-      "Conversion copy — research + positioning",
-      "Design, build, launch — you own it",
-      "Analytics + lead alerts",
-      "Bonus: 3 months of copy updates",
-      "30-day conversion review",
+      "Everything in the pilot",
+      "More words and more pages",
+      "Google Analytics",
+      "Email alerts",
+      "3 months of small edits",
     ],
     featured: true,
     pilot: false,
   },
   {
-    name: "Growth website",
+    name: "A full site",
     price: "$2,500",
     listPrice: "$2,500",
     duration: "2–3 weeks",
-    description: "The full site: 5–7 pages, copy, design, build, and a clear path to enquiry.",
-    items: ["5–7 pages", "Conversion copy", "Design + build", "Booking / estimate form", "SEO basics + analytics", "30 days support"],
+    description: "Five to seven pages. Every page has one clear next step.",
+    items: ["5–7 pages", "One clear next step per page", "A booking form", "Analytics"],
     featured: false,
     pilot: false,
   },
   {
-    name: "Custom",
+    name: "A web app",
     price: "$4,000",
     listPrice: "$4,000",
     duration: "3–5 weeks",
-    description: "For a web app, a multi-location site, or a booking flow that needs real engineering.",
-    items: ["Custom scope", "React / Next.js", "Integrations", "Auth / dashboards", "Scoped per project"],
+    description: "A tool, not a page. Logins, dashboards, data.",
+    items: ["Logins", "Dashboards", "Data and integrations", "Built in React"],
     featured: false,
     pilot: false,
   },
@@ -91,63 +89,53 @@ const packages = [
 const steps = [
   {
     number: "01",
-    title: "30-minute fit call",
-    body: "What you sell, who buys it, what the site needs to do, and the deadline. No pitch deck.",
+    title: "You send your page",
+    body: "Send the page you use now. Or just your firm name. That is all I need.",
   },
   {
     number: "02",
-    title: "Free 60-second teardown",
-    body: "I record a short walkthrough of your current page: what is clear, what leaks, and what I would change first.",
+    title: "I build one page",
+    body: "One page, three easy questions, real times for calls. Three days.",
   },
   {
     number: "03",
-    title: "Fixed scope + 50% deposit",
-    body: "One page: deliverables, date, revisions, price. You know the number before anything starts.",
-  },
-  {
-    number: "04",
-    title: "Build in 2–3 weeks",
-    body: "Daily updates, a staging link from day one, and you review in context — not in screenshots.",
-  },
-  {
-    number: "05",
-    title: "Launch + 30 days",
-    body: "Deploy, analytics, a short handover, and 30 days of support while the first enquiries come in.",
+    title: "You look, then pay",
+    body: "Open the link on your phone. If you like it, pay $400. If not, pay nothing.",
   },
 ];
 
 const faqs = [
   {
-    q: "Do you write the copy?",
-    a: "Yes. Copy is part of every package. I research the customer, the offer, and the objections, then write the pages around one action.",
+    q: "Do you write the words?",
+    a: "Yes. I write every word. You read it. You can change anything.",
   },
   {
-    q: "Do you build on WordPress, Framer, or React?",
-    a: "Whichever fits the job. Framer for fast marketing sites, React/Next.js for custom flows and integrations, WordPress when the client needs the familiar admin. You own the site and the domain.",
+    q: "Do you use WordPress, Framer, or React?",
+    a: "Whatever fits. I pick one and tell you why. You own the page and the domain.",
   },
   {
-    q: "Can you connect our booking or estimate form?",
-    a: "Yes — a form, a booking link, or an embed for your existing tool. If you need a custom booking engine, that is a custom scope.",
+    q: "Can it connect to my booking or my form?",
+    a: "Yes. Your booking link, your form, or your email. Tell me what you use.",
   },
   {
     q: "What do you need from me?",
-    a: "Photos, access to your domain/hosting, and one decision-maker for approvals. If you do not have photos, we use licensed stock or shoot on a phone — never fake a result.",
-  },
-  {
-    q: "How do payments work?",
-    a: "50% to start, 50% on delivery. Payoneer, Wise, or bank transfer. Invoices in USD.",
+    a: "Your page, or just your firm name. And one person who can say yes. No photos? I use clean stock images.",
   },
   {
     q: "Do you guarantee more leads?",
-    a: "I guarantee the build, the copy, the date, and a 30-day conversion review. If the page is not live within 14 days of the kickoff call, you do not pay. I do not guarantee enquiry volume — that depends on your traffic and demand. What I can do is make sure every ready visitor has one clear next step.",
+    a: "No. I promise the page, the words, and the date. I do not promise a number of calls — that depends on your ads, your area, and your prices. What I can do is make sure every ready visitor has one clear next step.",
+  },
+  {
+    q: "When do I pay?",
+    a: "After you see the page and say yes. $400. No deposit. Pay by card, Payoneer, Wise or bank transfer.",
   },
 ];
 
 export default function Websites() {
   useSeo({
-    title: "Websites — the $400 pilot, then the 14-day page | M.Heax",
+    title: "Websites — one page, $400, live in 3 days | M.Heax",
     description:
-      "Start with a $400, 72-hour pilot: one page, a three-question intake and a booking slot. You see it before you pay. Then the 14-Day Page or the full site.",
+      "One page. Three easy questions. A real time for the call. Live in 3 days for $400. You see it before you pay. If you do not like it, you pay nothing.",
     path: "/websites",
   });
 
@@ -158,33 +146,34 @@ export default function Websites() {
           Independent web studio
         </p>
         <h1 className="max-w-4xl font-display text-4xl font-medium leading-[1.08] text-balance text-[var(--color-paper)] sm:text-5xl md:text-6xl">
-          Websites that turn attention into business.
+          One page that brings you calls.
         </h1>
         <p className="mt-8 max-w-2xl text-lg leading-relaxed text-[var(--color-paper-dim)] md:text-xl">
-          I design, write, and build conversion-focused websites for businesses where one customer is
-          worth thousands — plus the intake, booking, and AI automation behind them. One person, from
-          research to launch.
+          I build one page for your firm. Three easy questions. A real time for the call. Live in 3
+          days. $400. You see it first — if you do not like it, you do not pay.
         </p>
 
         <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center">
-          <Button to="/work" variant="primary">
+          <Button to="/#contact" variant="primary">
+            Send me my page
+          </Button>
+          <Button to="/work" variant="secondary">
             See the work
           </Button>
-          <Button to="/#contact" variant="secondary">Get a free teardown</Button>
         </div>
 
         <div className="mt-10 flex flex-wrap gap-x-8 gap-y-3 border-t border-[var(--color-line)] pt-6 text-xs font-medium uppercase tracking-[0.18em] text-[var(--color-paper-dim)]">
-          <span>From $1,500 · 14 days</span>
-          <span>Fixed price</span>
-          <span>14-day guarantee</span>
-          <span>30-day review</span>
+          <span>$400</span>
+          <span>3 days</span>
+          <span>You see it first</span>
+          <span>You own it</span>
         </div>
 
         <section className="mt-24 border-t border-[var(--color-line)] pt-16">
           <SectionHeading
             eyebrow="Who it is for"
-            title="One studio, three kinds of business."
-            supporting="Immigration law is the current focus. Freight and hospitality come from the same build system — same copy process, same 14-day page."
+            title="Firms where one client is worth a lot."
+            supporting="Immigration law is the focus now. The same page works for freight, hotels, clinics — any business where one client pays for the page many times over."
           />
           <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">
             {audiences.map((item) => (
@@ -267,27 +256,23 @@ export default function Websites() {
 
           <div className="mt-10 border border-[var(--color-gold)] bg-[var(--color-ink-soft)] p-6 md:p-8">
             <p className="text-xs font-medium uppercase tracking-[0.18em] text-[var(--color-gold)]">
-              The 14-day guarantee
+              The simple rule
             </p>
             <p className="mt-4 max-w-3xl text-base leading-relaxed text-[var(--color-paper-dim)]">
-              If your booking page is not live within 14 days of the kickoff call, you do not pay.
-              After launch, we review the form for 30 days and fix anything that does not work as
-              scoped. I take four builds a month so the date holds. I do not promise a lead count —
-              that depends on your traffic — I promise the build, the copy, the date, and the
-              follow-through.
+              You see the page before you pay. If you do not like it, you pay nothing. No contract.
+              No monthly fee. The page is yours.
             </p>
           </div>
 
           <p className="mt-6 max-w-3xl text-xs leading-relaxed text-[var(--color-paper-dim)]">
-            Founding rate of $1,000 for the first two immigration law firms, in exchange for a
-            testimonial and a case study.{" "}
+            The $400 price is for the first three firms. After that the page is $1,500.{" "}
             <a
               href="/for-immigration-law"
               className="text-[var(--color-paper)] underline decoration-[var(--color-gold)] underline-offset-4"
             >
-              See the immigration offer
+              This is what it looks like for an immigration firm
             </a>
-            . Everything else is quoted at the standard rate.
+            .
           </p>
         </section>
 

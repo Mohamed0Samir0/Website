@@ -4,28 +4,18 @@ import { SectionHeading } from "../ui/SectionHeading";
 const steps = [
   {
     number: "01",
-    title: "Understand",
-    description: "Audience, problem, desire, objections, beliefs, alternatives.",
+    title: "You send your page",
+    description: "Send the page you use now. Or just your firm name. That is all I need.",
   },
   {
     number: "02",
-    title: "Find the Insight",
-    description: "Identify the strongest customer insight and the opportunity behind it.",
+    title: "I build one page",
+    description: "One page, three easy questions, and real times for calls. Three days.",
   },
   {
     number: "03",
-    title: "Build the Message",
-    description: "Develop the angle, value proposition, promise, mechanism, and core message.",
-  },
-  {
-    number: "04",
-    title: "Create",
-    description: "Turn the strategy into copy, creative concepts, and website structure.",
-  },
-  {
-    number: "05",
-    title: "Refine",
-    description: "Remove unnecessary complexity and make the message clearer, sharper, and easier to act on.",
+    title: "You look, then pay",
+    description: "I send you a link. Open it on your phone. If you like it, you pay $400. If not, you pay nothing.",
   },
 ];
 
@@ -34,22 +24,21 @@ export function HowIWork() {
     <section className="border-t border-[var(--color-line)] py-24 md:py-32">
       <Container>
         <SectionHeading
-          eyebrow="Process"
-          title="The Work Starts Before the Copy"
-          supporting="Good conversion work starts with understanding why someone should care — not with writing the first headline."
+          eyebrow="How it works"
+          title="Three steps. Three days."
+          supporting="No meetings. No long forms. No contract. You see the page before you pay."
         />
 
-        <div className="mt-16 flex flex-col">
+        <div className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-3">
           {steps.map((step) => (
-            <div
-              key={step.number}
-              className="grid grid-cols-1 gap-4 border-t border-[var(--color-line)] py-8 last:border-b md:grid-cols-[100px_1fr_1.4fr] md:items-center md:gap-10"
-            >
+            <div key={step.number} className="border-t border-[var(--color-line)] pt-6">
               <span className="font-display text-2xl text-[var(--color-gold)]">{step.number}</span>
-              <h3 className="font-display text-xl font-medium text-[var(--color-paper)] md:text-2xl">
+              <h3 className="mt-4 font-display text-xl font-medium text-[var(--color-paper)] md:text-2xl">
                 {step.title}
               </h3>
-              <p className="text-base leading-relaxed text-[var(--color-paper-dim)]">{step.description}</p>
+              <p className="mt-3 text-base leading-relaxed text-[var(--color-paper-dim)]">
+                {step.description}
+              </p>
             </div>
           ))}
         </div>

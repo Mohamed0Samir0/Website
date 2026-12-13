@@ -18,9 +18,9 @@ const DIST = path.resolve("dist");
 
 const routes = {
   "/": {
-    title: "M.Heax — websites, demos & AI automation for firms that sell trust",
+    title: "M.Heax — one page that brings you calls, live in 3 days",
     description:
-      "One page, a three-question intake and a booking slot — live in 72 hours for $400. You see it on staging before you pay. Websites and automation for immigration firms.",
+      "One page. Three easy questions. A real time for the call. Live in 3 days for $400. You see it first — if you do not like it, you pay nothing.",
     image: DEFAULT_IMAGE,
   },
   "/work": {
@@ -54,9 +54,9 @@ const routes = {
     image: `${SITE}/images/work/freight-quote.jpg`,
   },
   "/for-immigration-law": {
-    title: "Websites for immigration law firms — the $400 pilot | M.Heax",
+    title: "Immigration law firms — one page, $400, live in 3 days | M.Heax",
     description:
-      "One page, one three-question intake, one real consultation slot — live in 72 hours for $400. You see it on staging before you pay. First three firms.",
+      "One page for your immigration firm. Three easy questions. A real time for the call. $400, live in 3 days. You see it before you pay.",
     image: `${SITE}/images/work/immigration-case-path.jpg`,
   },
   "/for-ai-automation": {
@@ -72,9 +72,9 @@ const routes = {
     image: `${SITE}/images/work/immigration-case-path.jpg`,
   },
   "/websites": {
-    title: "Websites — the $400 pilot, then the 14-day page | M.Heax",
+    title: "Websites — one page, $400, live in 3 days | M.Heax",
     description:
-      "Start with a $400, 72-hour pilot: one page, a three-question intake and a booking slot. You see it before you pay. Then the 14-Day Page or the full site.",
+      "One page. Three easy questions. A real time for the call. Live in 3 days for $400. You see it before you pay. If you do not like it, you pay nothing.",
     image: `${SITE}/images/work/immigration-case-path.jpg`,
   },
   "/about": {

@@ -127,8 +127,8 @@ export default function Live() {
               Want this for your firm
             </p>
             <p className="mt-3 max-w-xl text-base leading-relaxed text-[var(--color-paper-dim)]">
-              The immigration offer is one page, one intake, one consultation slot — live in 14
-              days. The first two firms get the founding rate and become the first real case study.
+              The immigration offer is one page for $400. It goes live in 3 days. You see it first.
+              If you do not like it, you pay nothing.
             </p>
           </div>
           <Button to="/for-immigration-law" variant="primary">

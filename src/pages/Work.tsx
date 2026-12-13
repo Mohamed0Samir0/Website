@@ -22,8 +22,8 @@ export default function Work() {
           Client work and clickable demos.
         </h1>
         <p className="mt-7 max-w-2xl text-lg leading-relaxed text-[var(--color-paper-dim)] md:text-xl">
-          Four live demos and concept builds — websites, intakes, and booking paths. No paid client
-          work yet: the first two firms get the founding rate. The older concept work sits in the
+          Four live demos and concept builds — websites, forms, and booking pages. No paid client
+          work yet: the first three firms get the $400 price. The older concept work sits in the
           archive, clearly separated.
         </p>
         <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center">

@@ -20,63 +20,65 @@ const leaks = [
 ];
 
 const included = [
-  "One page, written around one action: a booked consultation",
-  "A 3-question intake that routes the visitor to the right consultation",
-  "Calendar / booking link, or a request form with named slots",
-  "Conversion copy — research, positioning, headlines, CTA",
-  "Mobile-first build, fast on a real phone",
-  "Bonus: Google Business Profile cleanup",
-  "Bonus: 3 months of copy updates",
-  "30-day conversion review after launch",
+  "One page. Short words. Easy to read.",
+  "Three questions. The answers pick the right call.",
+  "A real time for the call. Not a promise to call back.",
+  "Every answer comes to your email. You see the name, the phone, the time.",
+  "Works on a phone. Loads fast.",
 ];
 
 const process = [
   {
     number: "01",
-    title: "Teardown",
-    body: "I read your current intake path and show you where a ready client hesitates. Free, before anything starts.",
+    title: "You send your page",
+    body: "Send the page you use now. Or just your firm name. That is all I need to start.",
   },
   {
     number: "02",
-    title: "Copy + structure",
-    body: "The questions, the routing, the consultation types and the page copy. You approve the flow before the build.",
+    title: "I build it",
+    body: "I write the page, the three questions, and pick the times for calls. Three days.",
   },
   {
     number: "03",
-    title: "Build",
-    body: "Design, build and connect the booking step. Staging link from day one, reviewed on a real phone.",
+    title: "You look at it",
+    body: "I send you a link. Open it on your phone. Show it to your team.",
   },
   {
     number: "04",
-    title: "Launch",
-    body: "Live within 14 days of kickoff. Analytics, handover, and a 30-day review of the form.",
+    title: "You say yes or no",
+    body: "If you like it, it goes on your site and you pay $400. If you do not, you pay nothing.",
+  },
+  {
+    number: "05",
+    title: "Then, only if you want",
+    body: "The full page is $1,500. More words, more pages, more time. No pressure, no contract.",
   },
 ];
 
 const faqs = [
   {
-    q: "Is this legal advice or a case management system?",
-    a: "No. It is an intake and booking page. It does not give legal advice, score cases, or promise an outcome. Your firm reviews every question and every word before launch.",
+    q: "What if I do not like it?",
+    a: "You do not pay. I send you a link first. Open it. Show your team. If it is not right, say no. That is the end of it.",
   },
   {
-    q: "Can it connect to Clio, Lawmatics or our calendar?",
-    a: "Yes — a booking link, an embed, or a form that writes into your existing intake. A custom integration is a separate scope, quoted before it starts.",
+    q: "When do I pay?",
+    a: "After you see it and say yes. $400. No deposit. You can pay by card, Payoneer, Wise or bank transfer.",
   },
   {
-    q: "Who writes the intake questions?",
-    a: "I draft them from your practice areas and the way your firm already qualifies consultations. Your team reviews them for compliance before anything goes live.",
+    q: "Does it work with Clio, Lawmatics or my calendar?",
+    a: "Yes. I can use your booking link, or send the answers to your email, or connect it to your intake. Tell me what you use and I will say what is possible.",
   },
   {
-    q: "What does the 14-day guarantee actually cover?",
-    a: "If the page is not live within 14 days of the kickoff call, you do not pay the balance. It covers the delivery date and the agreed scope — not a number of cases.",
+    q: "Who writes the questions?",
+    a: "I do. Then you read them. You can change any word. You approve everything before it goes live.",
   },
   {
-    q: "What do you need from us?",
-    a: "Domain or hosting access, one decision-maker for approvals, and any brand assets you already have. No photos? We use licensed stock, never a fake result.",
+    q: "Is this legal advice?",
+    a: "No. It is a page with a form. It does not give advice, score cases, or promise a result. Your firm checks every word.",
   },
   {
-    q: "How do payments work?",
-    a: "50% to start, 50% on launch. USD, Payoneer, Wise or bank transfer. Fixed scope, fixed price.",
+    q: "What do you need from me?",
+    a: "Your page, or just your firm name. One person who can say yes. That is it. No photos? I use clean stock images.",
   },
 ];
 
@@ -84,7 +86,7 @@ export default function ForImmigrationLaw() {
   useSeo({
     title: "Websites for immigration law firms — the $400 pilot | M.Heax",
     description:
-      "One page, one three-question intake, one real consultation slot — live in 72 hours for $400. You see it on staging before you pay. First three firms.",
+      "One page for your immigration firm. Three easy questions. A real time for the call. $400, live in 3 days. You see it before you pay.",
     path: "/for-immigration-law",
   });
 
@@ -131,27 +133,27 @@ export default function ForImmigrationLaw() {
           For immigration law firms
         </p>
         <h1 className="max-w-4xl font-display text-4xl font-medium leading-[1.06] text-balance text-[var(--color-paper)] sm:text-5xl md:text-6xl">
-          Booked consultations in 14 days — or you don&apos;t pay the balance.
+          More calls. One page. $400.
         </h1>
         <p className="mt-8 max-w-2xl text-lg leading-relaxed text-[var(--color-paper-dim)] md:text-xl">
-          A single page that turns the people already searching for your firm into booked
-          consultations. Three questions, the right consultation, a real slot. Fixed scope. Fixed
-          date. One person.
+          I make one page for your firm. It asks three easy questions. Then it gives the person a
+          real time to talk to you. It goes live in three days. You see it first. If you do not like
+          it, you do not pay.
         </p>
 
         <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center">
           <Button href="#offer" variant="primary">
-            See the 14-day offer
+            See what you get
           </Button>
           <Button to="/live/immigration-case-path" variant="secondary">
-            Try the live intake demo
+            Try the page now
           </Button>
         </div>
 
         <div className="mt-10 flex flex-wrap gap-x-8 gap-y-3 border-t border-[var(--color-line)] pt-6 text-xs font-medium uppercase tracking-[0.18em] text-[var(--color-paper-dim)]">
-          <span>Founding $1,000 · list $1,500</span>
-          <span>14 days</span>
-          <span>50% to start</span>
+          <span>$400</span>
+          <span>3 days</span>
+          <span>You see it first</span>
           <span>You own it</span>
         </div>
       </Container>
@@ -274,52 +276,45 @@ export default function ForImmigrationLaw() {
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-[1fr_1.05fr] lg:gap-16">
             <div>
               <p className="mb-4 text-xs font-medium uppercase tracking-[0.25em] text-[var(--color-gold)]">
-                The 14-Day Booking Page
+                What you get
               </p>
               <h2 className="font-display text-3xl font-medium leading-[1.1] text-balance text-[var(--color-paper)] sm:text-4xl md:text-5xl">
-                One page. One intake. One booked consultation.
+                One page. Three questions. One real time.
               </h2>
               <p className="mt-6 max-w-xl text-base leading-relaxed text-[var(--color-paper-dim)] md:text-lg">
-                Built for firms where one case is worth thousands. The page does one job: move a
-                ready visitor from “I think this firm can help” to a confirmed consultation.
+                You do not need a new website. You need one page that turns a visitor into a call.
+                That is all this is.
               </p>
 
               <div className="mt-8 border border-[var(--color-gold)] bg-[var(--color-ink-soft)] p-6">
                 <p className="text-xs font-medium uppercase tracking-[0.18em] text-[var(--color-gold)]">
-                  The guarantee
+                  The price
                 </p>
+                <p className="mt-3 font-display text-4xl text-[var(--color-paper)]">$400</p>
                 <p className="mt-3 text-sm leading-relaxed text-[var(--color-paper-dim)]">
-                  If the page is not live within 14 days of the kickoff call, the balance is waived.
-                  I take four builds a month so the date holds. No case-count promises — that depends
-                  on your search demand.
+                  One page. Live in 3 days. You look at it first. If you do not like it, you do not
+                  pay.
                 </p>
               </div>
 
               <div className="mt-6 border border-[var(--color-line)] p-5">
-                <p className="text-xs font-medium uppercase tracking-[0.18em] text-[var(--color-gold)]">
-                  Start with the pilot
+                <p className="text-xs font-medium uppercase tracking-[0.18em] text-[var(--color-paper-dim)]">
+                  If you want more later
                 </p>
                 <p className="mt-2 text-sm leading-relaxed text-[var(--color-paper-dim)]">
-                  <span className="font-display text-2xl text-[var(--color-paper)]">$400</span> · 72
-                  hours · one page + the three-question intake + a booking slot. You see it on
-                  staging before you pay. First three firms only.
+                  The full page is $1,500. Same idea, more words, more pages. Only after you see the
+                  pilot.
                 </p>
               </div>
 
-              <div className="mt-6 flex flex-wrap items-baseline gap-3">
-                <span className="font-display text-4xl text-[var(--color-paper)]">From $1,000</span>
-                <span className="text-xs text-[var(--color-paper-dim)]">
-                  founding rate · list $1,500 · first two firms
-                </span>
-              </div>
-              <p className="mt-2 text-xs text-[var(--color-paper-dim)]">
-                50% to start, 50% on launch · 14 days · fixed scope
+              <p className="mt-4 text-xs text-[var(--color-paper-dim)]">
+                First three firms. No contract. No monthly fee.
               </p>
             </div>
 
             <div className="border border-[var(--color-line)] p-6 md:p-8">
               <p className="text-xs font-medium uppercase tracking-[0.18em] text-[var(--color-paper-dim)]">
-                What is included
+                What you get
               </p>
               <ul className="mt-5 flex flex-col gap-3">
                 {included.map((item) => (
@@ -331,11 +326,11 @@ export default function ForImmigrationLaw() {
               </ul>
               <div className="mt-8">
                 <Button href="#teardown" variant="primary" className="w-full justify-center">
-                  Get a free teardown first
+                  Send me my page
                 </Button>
               </div>
               <p className="mt-4 text-center text-[10px] leading-relaxed text-[var(--color-paper-dim)]">
-                Intake page only. Not legal advice. Your firm approves every question and every word.
+                One page only. Not legal advice. You approve every word.
               </p>
             </div>
           </div>
@@ -424,10 +419,10 @@ export default function ForImmigrationLaw() {
               The process
             </p>
             <h2 className="font-display text-3xl font-medium leading-[1.12] text-balance text-[var(--color-paper)] sm:text-4xl">
-              From teardown to live in 14 days.
+              Five steps. Three days. No surprises.
             </h2>
           </div>
-          <div className="mt-14 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-14 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-5">
             {process.map((item) => (
               <div key={item.number} className="border-t border-[var(--color-line)] pt-6">
                 <span className="font-display text-2xl text-[var(--color-gold)]">{item.number}</span>

@@ -4,51 +4,50 @@ import { Button } from "../ui/Button";
 
 const packages = [
   {
-    name: "The 72-Hour Pilot",
+    name: "The $400 pilot",
     price: "$400",
-    duration: "72 hours",
-    description:
-      "One page, one three-question intake, one booking link. You see it on staging before you pay.",
+    duration: "3 days",
+    description: "One page, three easy questions, and real times for calls. You see it before you pay.",
     items: [
-      "One page, written and built",
-      "3-question intake with routing",
-      "Booking link or a named slot",
-      "Wired to a demo inbox",
-      "First three firms only",
+      "One page, short and clear",
+      "Three easy questions",
+      "A real time for the call",
+      "Answers come to your email",
+      "First three firms",
     ],
     featured: true,
     badge: "Start here",
   },
   {
-    name: "The 14-Day Page",
+    name: "The full page",
     price: "$1,500",
-    duration: "14 days, guaranteed",
-    description: "The full offer: strategy, copy, design, build, launch, and the 30-day fix window.",
+    duration: "2 weeks",
+    description: "The whole page, start to finish. More words, more pages, more time.",
     items: [
-      "1 page + booking / estimate form",
-      "Conversion copy",
-      "Design, build, launch",
-      "Analytics + lead alerts",
-      "Bonus: 3 months of copy updates",
+      "Everything in the pilot",
+      "More words and more pages",
+      "Google Analytics",
+      "Email alerts",
+      "3 months of small edits",
     ],
     featured: false,
     badge: "",
   },
   {
-    name: "Growth website",
+    name: "A full site",
     price: "$2,500",
     duration: "2–3 weeks",
-    description: "The full site: copy, design, build, and a clear path to enquiry.",
-    items: ["5–7 pages", "Conversion copy", "Booking / estimate form", "SEO basics + analytics"],
+    description: "Five to seven pages. Every page has one clear next step.",
+    items: ["5–7 pages", "One clear next step per page", "A booking form", "Analytics"],
     featured: false,
     badge: "",
   },
   {
-    name: "Custom",
+    name: "A web app",
     price: "$4,000",
     duration: "3–5 weeks",
-    description: "A web app, a multi-location site, or a booking flow that needs engineering.",
-    items: ["Custom scope", "React / Next.js", "Integrations", "Auth / dashboards"],
+    description: "A tool, not a page. Logins, dashboards, data.",
+    items: ["Logins", "Dashboards", "Data and integrations", "Built in React"],
     featured: false,
     badge: "",
   },
@@ -60,9 +59,9 @@ export function Packages() {
       <Container>
         <div className="flex flex-col items-start justify-between gap-8 md:flex-row md:items-end">
           <SectionHeading
-            eyebrow="Packages"
-            title="Fixed price. Fixed date. One person."
-            supporting="The pilot is the first step: $400, 72 hours, and you see it before you pay. The 14-Day Page is the full build."
+            eyebrow="Prices"
+            title="One price. One page. One week."
+            supporting="Most people start with the $400 pilot. You see the page before you pay."
           />
           <Button to="/websites" variant="ghost" className="hidden md:inline-flex">
             What is included
@@ -114,13 +113,11 @@ export function Packages() {
 
         <div className="mt-8 border border-[var(--color-gold)] bg-[var(--color-ink-soft)] p-5 md:p-6">
           <p className="text-xs font-medium uppercase tracking-[0.18em] text-[var(--color-gold)]">
-            The pilot rule
+            The simple rule
           </p>
           <p className="mt-3 text-sm leading-relaxed text-[var(--color-paper-dim)]">
-            You see the page on staging before you pay. If it is not right, you do not continue — and
-            you keep what was built. After the pilot, the 14-day guarantee applies: if the full page
-            is not live within 14 days of kickoff, you do not pay. Three builds a month, so the date
-            holds.
+            You see the page before you pay. If you do not like it, you pay nothing. No contract. No
+            monthly fee. The page is yours.
           </p>
         </div>
 
@@ -128,15 +125,7 @@ export function Packages() {
           <Button to="/websites" variant="ghost">What is included</Button>
         </div>
         <p className="mt-8 text-xs leading-relaxed text-[var(--color-paper-dim)]">
-          Prices are fixed in USD. The $1,000 14-day rate is the founding rate for the first two
-          immigration law firms —{" "}
-          <a
-            href="/for-immigration-law"
-            className="text-[var(--color-paper)] underline decoration-[var(--color-gold)] underline-offset-4"
-          >
-            see the immigration offer
-          </a>
-          . Everything else is quoted at the standard rate.
+          The $400 price is for the first three firms. After that it is $1,500. Prices are in USD.
         </p>
       </Container>
     </section>
