@@ -11,7 +11,7 @@ const leaks = [
   },
   {
     title: "The form asks for too much",
-    body: "Eight fields before a callback is a test, not an intake. Most people leave before the third one.",
+    body: "Eight fields before a callback is a test, not a welcome. Most people leave before the third one.",
   },
   {
     title: "The answer has no next step",
@@ -66,7 +66,7 @@ const faqs = [
   },
   {
     q: "Does it work with Clio, Lawmatics or my calendar?",
-    a: "Yes. I can use your booking link, or send the answers to your email, or connect it to your intake. Tell me what you use and I will say what is possible.",
+    a: "Yes. I can use your booking link, or send the answers to your email, or connect it to your system. Tell me what you use and I will say what is possible.",
   },
   {
     q: "Who writes the questions?",
@@ -77,14 +77,18 @@ const faqs = [
     a: "No. It is a page with a form. It does not give advice, score cases, or promise a result. Your firm checks every word.",
   },
   {
-    q: "What do you need from me?",
-    a: "Your page, or just your firm name. One person who can say yes. That is it. No photos? I use clean stock images.",
+    q: "Why $500?",
+    a: "The first three firms get $500 and give me a testimonial and a case study. After that, the page is $1,500.",
+  },
+  {
+    q: "Do you promise more clients?",
+    a: "No. I promise the page, the words, and the date. More clients come from your traffic and your prices.",
   },
 ];
 
 export default function ForImmigrationLaw() {
   useSeo({
-    title: "Websites for immigration law firms — the $500 pilot | M.Heax",
+    title: "Immigration law firms — one page, $500, live in 3 days | M.Heax",
     description:
       "One page for your immigration firm. Three easy questions. A real time for the call. $500, live in 3 days. You see it before you pay.",
     path: "/for-immigration-law",
@@ -107,7 +111,7 @@ export default function ForImmigrationLaw() {
       const result = await submitIntake({
         email,
         website: url,
-        message: "Free intake teardown request — immigration law",
+        message: "Free page teardown request - immigration law",
         source: "for-immigration-law",
         pageUrl: typeof window === "undefined" ? null : window.location.href,
         honeypot,
@@ -188,6 +192,16 @@ export default function ForImmigrationLaw() {
               </div>
             ))}
           </div>
+
+          <div className="mt-10 border border-[var(--color-gold)] bg-[var(--color-ink-soft)] p-6 md:p-8">
+            <p className="font-display text-2xl leading-snug text-[var(--color-paper)] md:text-3xl">
+              One case is worth more than this page.
+            </p>
+            <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[var(--color-paper-dim)]">
+              Lose one consultation a month and the page costs you nothing. Lose one a week and it is
+              the most expensive page you own.
+            </p>
+          </div>
         </Container>
       </section>
 
@@ -200,11 +214,12 @@ export default function ForImmigrationLaw() {
                 The live demo
               </p>
               <h2 className="font-display text-3xl font-medium leading-[1.12] text-balance text-[var(--color-paper)] sm:text-4xl">
-                Try the intake a ready client would use.
+                Try the page a ready client would use.
               </h2>
               <p className="mt-5 text-base leading-relaxed text-[var(--color-paper-dim)] md:text-lg">
-                Three questions: what they need, where they are, how soon. The page routes them to
-                the right consultation and offers a named slot. No account, no download.
+                Three questions: what they need, where they are, and how soon. The page picks the
+                right consultation and offers a real time. At the end you get a reference number —
+                the same thing your paralegal would see.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 {["Family", "Removal defense", "Work visa", "DACA / asylum", "Citizenship"].map((label) => (
@@ -305,12 +320,21 @@ export default function ForImmigrationLaw() {
                 </p>
                 <p className="mt-2 text-sm leading-relaxed text-[var(--color-paper-dim)]">
                   The full page is $1,500. Same idea, more words, more pages. Only after you see the
-                  pilot.
+                  page.
+                </p>
+              </div>
+
+              <div className="mt-6 border border-[var(--color-line)] p-5">
+                <p className="text-xs font-medium uppercase tracking-[0.18em] text-[var(--color-paper-dim)]">
+                  In exchange
+                </p>
+                <p className="mt-2 text-sm leading-relaxed text-[var(--color-paper-dim)]">
+                  One testimonial and one case study. That is the deal for the first three firms.
                 </p>
               </div>
 
               <p className="mt-4 text-xs text-[var(--color-paper-dim)]">
-                First three firms. No contract. No monthly fee.
+                First three firms only. No contract. No monthly fee. You own the page.
               </p>
             </div>
 
@@ -352,7 +376,7 @@ export default function ForImmigrationLaw() {
               </h2>
               <p className="mt-5 text-base leading-relaxed text-[var(--color-paper-dim)] md:text-lg">
                 A family petition, an asylum clock, a court date — the person searching is often
-                reading in Arabic, on a phone, after hours. An English-only intake asks them to
+                reading in Arabic, on a phone, after hours. An English-only form asks them to
                 translate their own emergency before they are allowed to ask for help. Most of them
                 close the tab instead.
               </p>
@@ -372,7 +396,7 @@ export default function ForImmigrationLaw() {
               </ul>
               <div className="mt-8 flex flex-col gap-4 sm:flex-row">
                 <Button to="/live/arabic-intake" variant="primary">
-                  Run the Arabic intake
+                  See the Arabic page
                 </Button>
                 <Button href="#teardown" variant="secondary">
                   Ask for a teardown
@@ -471,20 +495,20 @@ export default function ForImmigrationLaw() {
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-2 lg:gap-20">
             <div>
               <p className="mb-4 text-xs font-medium uppercase tracking-[0.25em] text-[var(--color-gold)]">
-                No obligation
+                Free first read
               </p>
               <h2 className="font-display text-3xl font-medium leading-[1.12] text-balance text-[var(--color-paper)] sm:text-4xl">
-                Send the intake page. I&apos;ll show you where it loses the consultation.
+                Send your page. I&apos;ll send back the first thing I would change.
               </h2>
               <p className="mt-6 text-base leading-relaxed text-[var(--color-paper-dim)] md:text-lg">
-                A 60-second read: what a ready client sees first, where they hesitate, and the one
-                change I would make before a rebuild. Not a technical audit, not a sales call.
+                One message. One fix. No charge. If it makes sense, the page is $500 and live in 3
+                days.
               </p>
               <ul className="mt-8 flex flex-col gap-3">
                 {[
                   "The first screen, on a phone",
-                  "The intake questions and the drop-off point",
-                  "The next step after the answer",
+                  "The questions it asks",
+                  "The step after the answer",
                 ].map((item) => (
                   <li key={item} className="flex items-center gap-3 text-sm text-[var(--color-paper-dim)]">
                     <span className="h-1 w-1 rounded-full bg-[var(--color-gold)]" />
@@ -497,9 +521,9 @@ export default function ForImmigrationLaw() {
             <form onSubmit={submitTeardown} className="flex flex-col gap-5" noValidate>
               {status === "sent" ? (
                 <div className="border-t border-[var(--color-line)] pt-6" role="status">
-                  <p className="font-display text-2xl text-[var(--color-paper)]">Request received.</p>
+                  <p className="font-display text-2xl text-[var(--color-paper)]">Got it.</p>
                   <p className="mt-3 text-sm leading-relaxed text-[var(--color-paper-dim)]">
-                    I&apos;ll send the teardown to your email. If it&apos;s easier, write directly to
+                    I reply by email, usually the same day. If it is easier, write directly to
                     Samir@mheax.com.
                   </p>
                   <button
@@ -515,8 +539,8 @@ export default function ForImmigrationLaw() {
                   <input
                     type="url"
                     required
-                    placeholder="Link to your intake or consultation page"
-                    aria-label="Link to your intake or consultation page"
+                    placeholder="Your site URL"
+                    aria-label="Your site URL"
                     value={url}
                     onChange={(event) => setUrl(event.target.value)}
                     className="border-b border-[var(--color-line)] bg-transparent py-3 text-sm text-[var(--color-paper)] outline-none placeholder:text-[var(--color-paper-dim)] focus:border-[var(--color-gold)]"
@@ -547,7 +571,7 @@ export default function ForImmigrationLaw() {
                     disabled={status === "sending"}
                     className="group mt-2 inline-flex w-fit items-center gap-2 rounded-full bg-[var(--color-gold)] px-6 py-3 text-sm font-medium text-[var(--color-ink)] transition-colors hover:bg-[var(--color-gold-soft)] disabled:cursor-wait disabled:opacity-70"
                   >
-                    <span>{status === "sending" ? "Sending…" : "Request the teardown"}</span>
+                    <span>{status === "sending" ? "Sending…" : "Send my page"}</span>
                     <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
                   </button>
                   {status === "error" && (
