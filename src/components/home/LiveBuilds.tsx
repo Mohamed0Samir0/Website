@@ -16,14 +16,14 @@ interface Build {
 
 const builds: Build[] = [
   {
-    name: "Immigration page",
-    location: "Live product demo",
+    name: "Rivano Immigration",
+    location: "Austin, USA",
     type: "Consultation page",
     image: "/images/work/immigration-case-path.jpg",
-    href: "/live/immigration-case-path",
+    href: "https://rivano.mheax.com/",
     note: "Three questions, then a real time for the call. English, left to right.",
-    internal: true,
-    label: "mheax.com/live/immigration-case-path",
+    internal: false,
+    label: "rivano.mheax.com",
     badge: "Live demo",
   },
   {
