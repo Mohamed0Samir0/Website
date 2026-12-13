@@ -1,6 +1,7 @@
-import { useState } from "react";
+﻿import { useState } from "react";
 import { Container } from "../components/ui/Container";
 import { Button } from "../components/ui/Button";
+import { useSeo } from "../lib/seo";
 import { newIdempotencyKey, submitIntake } from "../lib/intake";
 
 const questions = [
@@ -42,6 +43,14 @@ const faqs = [
 ];
 
 export default function ForBoutiqueHotels() {
+  useSeo({
+    title: "Websites for boutique hotels — direct bookings | M.Heax",
+    description:
+      "A booking path built around the stay, so the OTA tab is not the default. For independent hotels and inns.",
+    path: "/for-boutique-hotels",
+    image: "https://www.mheax.com/images/work/alder-demo.jpg",
+  });
+
   const [url, setUrl] = useState("");
   const [email, setEmail] = useState("");
   const [honeypot, setHoneypot] = useState("");
@@ -233,8 +242,8 @@ export default function ForBoutiqueHotels() {
                 How Objection-First Messaging Applies to Hospitality
               </h2>
               <p className="mt-5 text-base leading-relaxed text-[var(--color-paper-dim)] md:text-lg">
-                In our work with innRoad—a leading property management platform powering
-                thousands of independent hotel operators—we mapped the exact friction points that
+                In a concept study for innRoad - a leading property management platform powering
+                thousands of independent hotel operators - we mapped the exact friction points that
                 make operators hesitate before making a high-stakes decision.
               </p>
               <p className="mt-5 text-base leading-relaxed text-[var(--color-paper-dim)] md:text-lg">
@@ -270,7 +279,7 @@ export default function ForBoutiqueHotels() {
                 No-Obligation
               </p>
               <h2 className="font-display text-3xl font-medium leading-[1.15] text-balance text-[var(--color-paper)] md:text-4xl">
-                Free 5-Minute Booking Page Teardown
+                Free 60-Second Booking Page Teardown
               </h2>
               <p className="mt-6 text-base leading-relaxed text-[var(--color-paper-dim)] md:text-lg">
                 Send your hotel's website or direct-booking page, and I'll send back a short,

@@ -4,7 +4,8 @@ import { cn } from "../../utils/cn";
 
 const links = [
   { label: "Work", to: "/work" },
-  { label: "Services", to: "/services" },
+  { label: "Engine", to: "/engine" },
+  { label: "Websites", to: "/websites" },
   { label: "About", to: "/about" },
 ];
 

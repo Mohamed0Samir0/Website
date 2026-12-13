@@ -1,17 +1,26 @@
 import { Container } from "../components/ui/Container";
 import { Button } from "../components/ui/Button";
+import { useSeo } from "../lib/seo";
 
 const companyServices = [
-  "Conversion Copywriting",
-  "Creative Strategy",
-  "Conversion-Focused Websites",
+  "Website Design",
+  "Website Copy",
   "Landing Pages",
-  "Email Marketing",
-  "Creative Concepts",
-  "Visual Direction",
+  "React / Next.js",
+  "Framer",
+  "SEO Basics",
+  "Analytics",
+  "CRO",
 ];
 
 export default function About() {
+  useSeo({
+    title: "About Mohamed Samir — M.Heax",
+    description:
+      "One person, from research to launch. Conversion copy and strategy, design, build, and the automation behind the page.",
+    path: "/about",
+  });
+
   return (
     <div className="pb-28 pt-36 md:pt-44">
       <Container>
@@ -23,7 +32,7 @@ export default function About() {
           Mohamed Samir
         </h1>
         <p className="mt-3 text-lg text-[var(--color-paper-dim)]">
-          Conversion Copywriter &amp; Creative Strategist
+          Web Designer &amp; Developer
         </p>
 
         <div className="mt-12 grid grid-cols-1 gap-14 md:grid-cols-[1fr_1.3fr] md:gap-20">
@@ -37,14 +46,6 @@ export default function About() {
               <a href="mailto:Samir@mheax.com" className="text-sm text-[var(--color-paper)] hover:text-[var(--color-gold)]">
                 Samir@mheax.com
               </a>
-              <a
-                href="https://www.linkedin.com/in/mohamed-samir-52bb5928b/"
-                target="_blank"
-                rel="noreferrer"
-                className="text-sm text-[var(--color-paper)] hover:text-[var(--color-gold)]"
-              >
-                LinkedIn
-              </a>
               <div className="mt-4">
                 <Button to="/#contact" variant="secondary">Work With Me</Button>
               </div>
@@ -52,22 +53,25 @@ export default function About() {
           </div>
 
           <div className="space-y-6 text-lg leading-relaxed text-[var(--color-paper-dim)] md:text-xl">
-            <p>I'm Samir, an independent conversion copywriter and creative strategist.</p>
+            <p>I'm Samir, a web designer and developer.</p>
             <p>
-              I work on paid ads, landing pages, email, and conversion-focused websites — combining
-              customer research, direct-response copy, and creative thinking to make marketing
-              clearer and easier to act on.
+              I build conversion-focused websites for businesses where one customer is worth
+              thousands. One person, one point of contact, from research to launch.
             </p>
             <p>
-              When the idea needs more than copy alone, I also develop creative concepts and visual
-              direction to help communicate the message.
+              My background is in conversion copy and strategy, so the site is not just a design. It
+              starts with the customer, the offer, and the one action the page needs to produce.
             </p>
             <p>
-              My approach is simple: understand the customer, find the strongest insight, build the
-              right angle, and turn it into clear communication.
+              Before web design, I spent years in customer experience and travel operations. That is
+              where I learned where a customer gives up — long before a designer sees the page.
+            </p>
+            <p>
+              I design and build the whole thing: the pages, the copy, the forms, the analytics, and
+              the launch. No hand-offs, no agency account manager.
             </p>
             <p className="border-l-2 border-[var(--color-gold)] pl-5 text-base font-medium uppercase tracking-[0.05em] text-[var(--color-paper)] md:text-lg">
-              Good products don't always need louder advertising. They need clearer reasons to act.
+              Copy, design, build, launch. One person.
             </p>
           </div>
         </div>
@@ -78,31 +82,28 @@ export default function About() {
             The Studio
           </p>
           <h2 className="max-w-3xl font-display text-3xl font-medium leading-[1.15] text-balance text-[var(--color-paper)] sm:text-4xl md:text-5xl">
-            M.Heax — Conversion-focused websites, copy, and creative strategy.
+            M.Heax — a web studio for businesses where one customer is worth thousands.
           </h2>
 
           <div className="mt-10 max-w-3xl space-y-6 text-lg leading-relaxed text-[var(--color-paper-dim)]">
             <p>
-              M.Heax is an independent creative studio focused on helping brands communicate more
-              clearly and convert more effectively.
+              M.Heax is a one-person web studio. I design, write, and build the whole site — not a
+              template, not a hand-off to a developer.
             </p>
             <p>
-              The work sits at the intersection of conversion copywriting, creative strategy, and
-              website experience.
+              The work is for businesses where one customer is worth thousands: service companies,
+              B2B firms, and local operators. A better website pays for itself with one or two jobs.
             </p>
             <p>
-              That includes paid ad copy, landing pages, email, creative concepts, and
-              conversion-focused websites built around the customer, the offer, and the action that
-              matters.
+              Every project starts with the customer and the offer, then turns that into the pages,
+              the copy, the proof, and the form. The build is responsive, fast, and connected to the
+              way you already capture leads.
             </p>
             <p>
-              The process starts with customer understanding — identifying the problem, desire,
-              belief, objection, and insight — then turning those findings into stronger messaging,
-              clearer creative ideas, and practical execution.
+              Fixed price, fixed date, one point of contact. Most sites go live in 2–3 weeks.
             </p>
             <p>
-              M.Heax is intentionally focused. Copy and strategy lead. Visuals and execution support
-              the idea.
+              M.Heax is intentionally small. You talk to the person doing the work.
             </p>
           </div>
 

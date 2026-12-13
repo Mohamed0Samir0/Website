@@ -1,4 +1,5 @@
 import type { FormEvent } from "react";
+import { SUPABASE_PUBLISHABLE_KEY, SUPABASE_URL } from "./supabase";
 
 /**
  * Public intake client.
@@ -7,14 +8,6 @@ import type { FormEvent } from "react";
  * with the publishable key, exactly like the CRM's own lead form. The function
  * owns validation, the honeypot, the quiet period and the hourly ceiling.
  */
-
-const SUPABASE_URL = (
-  import.meta.env.VITE_SUPABASE_URL || "https://gfaholjqdggurxiihtak.supabase.co"
-).replace(/\/$/, "");
-
-const SUPABASE_PUBLISHABLE_KEY =
-  import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY ||
-  "sb_publishable_fdux_zXF4BrDbNXnltx9EQ_1dS8-Omm";
 
 export interface IntakeInput {
   name?: string | null;

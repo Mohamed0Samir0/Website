@@ -2,10 +2,20 @@ import { Link, useParams } from "react-router-dom";
 import { Container } from "../components/ui/Container";
 import { Button } from "../components/ui/Button";
 import { caseStudies, getCaseStudy } from "../data/work";
+import { useSeo } from "../lib/seo";
 
 export default function CaseStudy() {
   const { slug } = useParams();
   const project = getCaseStudy(slug ?? "");
+
+  useSeo({
+    title: project ? `${project.brand} — strategy teardown | M.Heax` : "Case study not found | M.Heax",
+    description: project
+      ? `${project.tagline} ${project.description}`.slice(0, 300)
+      : "That strategy teardown does not exist. The demos and the offers are one click away.",
+    path: `/work/${slug ?? ""}`,
+    noindex: !project,
+  });
 
   if (!project) {
     return (

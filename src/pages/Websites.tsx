@@ -1,23 +1,23 @@
-import { Container } from "../components/ui/Container";
+﻿import { Container } from "../components/ui/Container";
 import { Button } from "../components/ui/Button";
+import { useSeo } from "../lib/seo";
 import { SectionHeading } from "../components/ui/SectionHeading";
 
 const audiences = [
   {
-    title: "Service businesses",
-    body: "Where one customer is worth thousands. The site has to turn attention into a call, an estimate, or a booking — not just look good.",
+    title: "Immigration law firms",
+    body: "Family petitions, removal defense, employment visas, humanitarian cases. The site routes each visitor to the right consultation through a pre-screening intake instead of dropping them in a generic inbox.",
+    primary: true,
   },
   {
-    title: "B2B firms",
-    body: "Consulting, recruiting, finance, insurance, MSPs. The buyer reads before they reply, so the site carries the proof and the next step.",
+    title: "Freight & logistics",
+    body: "Forwarders, brokers and drayage operators. Lane pages, a quote form that asks for weight, commodity and ZIP codes, and a reference number the shipper can track.",
+    primary: false,
   },
   {
-    title: "Local operators",
-    body: "Roofing, dental, med spa, legal, home services. The work is local; the website should make the phone ring and the form fill.",
-  },
-  {
-    title: "Founders & small teams",
-    body: "A site that has to sell before the first call. Clear offer, strong proof, and one path to a conversation.",
+    title: "Boutique hospitality",
+    body: "Independent inns and guesthouses that lose bookings to the OTAs. Room detail, a direct-booking flow, and the local landmarks guests actually search for.",
+    primary: false,
   },
 ];
 
@@ -34,8 +34,8 @@ const included = [
 
 const packages = [
   {
-    name: "The 14-Day Booking Page",
-    price: "From $1,000",
+    name: "The 14-Day Page",
+    price: "From $1,500",
     listPrice: "$1,500",
     duration: "14 days, guaranteed",
     description: "One page, one form, one action: a booked call, estimate, or consultation.",
@@ -51,7 +51,7 @@ const packages = [
   },
   {
     name: "Growth website",
-    price: "From $2,000",
+    price: "From $2,500",
     listPrice: "$2,500",
     duration: "2–3 weeks",
     description: "The full site: 5–7 pages, copy, design, build, and a clear path to enquiry.",
@@ -60,7 +60,7 @@ const packages = [
   },
   {
     name: "Custom",
-    price: "From $3,500",
+    price: "From $4,000",
     listPrice: "$4,000",
     duration: "3–5 weeks",
     description: "For a web app, a multi-location site, or a booking flow that needs real engineering.",
@@ -72,12 +72,12 @@ const packages = [
 const steps = [
   {
     number: "01",
-    title: "20-minute fit call",
+    title: "30-minute fit call",
     body: "What you sell, who buys it, what the site needs to do, and the deadline. No pitch deck.",
   },
   {
     number: "02",
-    title: "Free 5-minute teardown",
+    title: "Free 60-second teardown",
     body: "I record a short walkthrough of your current page: what is clear, what leaks, and what I would change first.",
   },
   {
@@ -125,32 +125,37 @@ const faqs = [
 ];
 
 export default function Websites() {
+  useSeo({
+    title: "Websites — fixed price, fixed date, one person | M.Heax",
+    description:
+      "The 14-Day Page, the Growth website and custom builds. Conversion copy, design, build and launch by one person. From $1,500.",
+    path: "/websites",
+  });
+
   return (
     <div className="pb-28 pt-36 md:pt-44">
       <Container>
         <p className="mb-5 text-xs font-medium uppercase tracking-[0.25em] text-[var(--color-gold)]">
-          Website design &amp; build
+          Independent web studio
         </p>
         <h1 className="max-w-4xl font-display text-4xl font-medium leading-[1.08] text-balance text-[var(--color-paper)] sm:text-5xl md:text-6xl">
-          Websites that turn attention into booked jobs.
+          Websites that turn attention into business.
         </h1>
         <p className="mt-8 max-w-2xl text-lg leading-relaxed text-[var(--color-paper-dim)] md:text-xl">
-          I design, write, and build conversion-focused websites for businesses where one customer
-          is worth thousands. One person, one point of contact, live in 2–3 weeks.
+          I design, write, and build conversion-focused websites for businesses where one customer is
+          worth thousands — plus the intake, booking, and AI automation behind them. One person, from
+          research to launch.
         </p>
 
         <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center">
-          <Button
-            variant="primary"
-            onClick={() => document.getElementById("packages")?.scrollIntoView({ behavior: "smooth" })}
-          >
-            See packages
+          <Button to="/work" variant="primary">
+            See the work
           </Button>
           <Button to="/#contact" variant="secondary">Get a free teardown</Button>
         </div>
 
         <div className="mt-10 flex flex-wrap gap-x-8 gap-y-3 border-t border-[var(--color-line)] pt-6 text-xs font-medium uppercase tracking-[0.18em] text-[var(--color-paper-dim)]">
-          <span>From $1,000 · 14 days</span>
+          <span>From $1,500 · 14 days</span>
           <span>Fixed price</span>
           <span>14-day guarantee</span>
           <span>30-day review</span>
@@ -159,12 +164,20 @@ export default function Websites() {
         <section className="mt-24 border-t border-[var(--color-line)] pt-16">
           <SectionHeading
             eyebrow="Who it is for"
-            title="High-ticket businesses, not everyone."
-            supporting="If one customer is worth thousands, a better website pays for itself. These are the businesses I build for."
+            title="One studio, three kinds of business."
+            supporting="Immigration law is the current focus. Freight and hospitality come from the same build system — same copy process, same 14-day page."
           />
-          <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2">
+          <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">
             {audiences.map((item) => (
-              <div key={item.title} className="border border-[var(--color-line)] p-6">
+              <div
+                key={item.title}
+                className={`border p-6 ${item.primary ? "border-[var(--color-gold)] bg-[var(--color-ink-soft)]" : "border-[var(--color-line)]"}`}
+              >
+                {item.primary && (
+                  <span className="mb-4 inline-block rounded-full bg-[var(--color-gold)] px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-[var(--color-ink)]">
+                    Current focus
+                  </span>
+                )}
                 <h3 className="font-display text-xl font-medium text-[var(--color-paper)]">{item.title}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-[var(--color-paper-dim)]">{item.body}</p>
               </div>
@@ -215,9 +228,6 @@ export default function Websites() {
                   <span className="font-display text-4xl text-[var(--color-paper)]">{pkg.price}</span>
                   <span className="text-xs text-[var(--color-paper-dim)]">/ project</span>
                 </div>
-                <p className="mt-1 text-xs text-[var(--color-paper-dim)]">
-                  Early rate · list {pkg.listPrice}
-                </p>
                 <p className="mt-1 text-xs uppercase tracking-[0.18em] text-[var(--color-gold)]">{pkg.duration}</p>
                 <ul className="mt-6 flex flex-1 flex-col gap-2">
                   {pkg.items.map((item) => (
@@ -250,8 +260,15 @@ export default function Websites() {
           </div>
 
           <p className="mt-6 max-w-3xl text-xs leading-relaxed text-[var(--color-paper-dim)]">
-            Early pricing applies to the first three projects in exchange for a testimonial and a
-            case study. After that, the rates are $1,500 / $2,500 / $4,000 — the scope is the same.
+            Founding rate of $1,000 for the first two immigration law firms, in exchange for a
+            testimonial and a case study.{" "}
+            <a
+              href="/for-immigration-law"
+              className="text-[var(--color-paper)] underline decoration-[var(--color-gold)] underline-offset-4"
+            >
+              See the immigration offer
+            </a>
+            . Everything else is quoted at the standard rate.
           </p>
         </section>
 
@@ -299,7 +316,7 @@ export default function Websites() {
             Have a site that should be bringing in more work?
           </h2>
           <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-[var(--color-paper-dim)]">
-            Send the URL. I will send a free 5-minute teardown with the first changes I would make.
+            Send the URL. I will send a free 60-second teardown with the first changes I would make.
           </p>
           <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
             <Button to="/#contact" variant="primary">Get a free teardown</Button>
