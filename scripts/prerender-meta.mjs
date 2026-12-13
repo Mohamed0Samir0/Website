@@ -24,9 +24,9 @@ const routes = {
     image: DEFAULT_IMAGE,
   },
   "/work": {
-    title: "Work — live demos and concept builds | M.Heax",
+    title: "Work — four pages you can click | M.Heax",
     description:
-      "Four working demos: an immigration consultation intake in English and Arabic, a freight quote flow, and a boutique inn booking path. Self-initiated builds, honestly labelled.",
+      "Four working pages: immigration in English and Arabic, a freight quote and a hotel booking. My own builds, not client work. The first three firms get the $500 page.",
     image: DEFAULT_IMAGE,
   },
   "/live": {

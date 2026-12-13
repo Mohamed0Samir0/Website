@@ -179,7 +179,7 @@ export default function FreightQuoteDemo() {
               Live demo · Freight quote page
             </p>
             <p className="mt-2 text-sm text-[var(--color-paper-dim)]">
-              A working demo of the 14-Day Quote Page for forwarders.
+              A working demo of the quote page I build for forwarders.
             </p>
           </div>
           <Button to="/" variant="ghost">
