@@ -1,5 +1,6 @@
 import { Hero } from "../components/home/Hero";
 import { ProofBar } from "../components/home/ProofBar";
+import { FaceStrip } from "../components/home/FaceStrip";
 import { ForWhom } from "../components/home/ForWhom";
 import { Signs } from "../components/home/Signs";
 import { LiveBuilds } from "../components/home/LiveBuilds";
@@ -24,6 +25,7 @@ export default function Home() {
     <>
       <Hero />
       <ProofBar />
+      <FaceStrip />
       <ForWhom />
       <Signs />
       <LiveBuilds />
