@@ -2,7 +2,7 @@ import { useMemo, useState } from "react";
 import { Container } from "../components/ui/Container";
 import { Button } from "../components/ui/Button";
 import { useSeo } from "../lib/seo";
-import { newIdempotencyKey, submitIntake } from "../lib/intake";
+import { rpc } from "../lib/supabase";
 
 type Mode = "FCL" | "LCL" | "AIR" | "ROAD";
 
@@ -100,7 +100,6 @@ export default function FreightQuoteDemo() {
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
   const [error, setError] = useState("");
   const [ref, setRef] = useState("");
-  const [idempotencyKey, setIdempotencyKey] = useState(newIdempotencyKey);
 
   const set = <K extends keyof FormState>(key: K, value: FormState[K]) =>
     setForm((prev) => ({ ...prev, [key]: value }));
@@ -127,35 +126,23 @@ export default function FreightQuoteDemo() {
     const refNumber = reference();
 
     try {
-      const result = await submitIntake({
-        name: form.name,
-        email: form.email,
-        phone: form.phone,
-        company: form.company,
-        message: [
-          "Live demo — freight quote page",
-          `Ref: ${refNumber}`,
-          `Mode: ${form.mode}`,
-          `Route: ${form.origin} -> ${form.destination}`,
-          `Commodity: ${form.commodity}`,
-          `HS code: ${form.hsCode || "not provided"}`,
-          `Weight: ${form.weight} kg`,
-          `Volume: ${form.volume || "not provided"} cbm`,
-          `Incoterm: ${form.incoterm}`,
-          `Ready date: ${form.readyDate}`,
-          `DG: ${form.dg ? "yes" : "no"}`,
-          `Temperature controlled: ${form.temp ? "yes" : "no"}`,
-          `Insurance: ${form.insurance ? "yes" : "no"}`,
-        ].join(" | "),
-        source: "live-freight-quote-demo",
-        pageUrl: typeof window === "undefined" ? null : window.location.href,
-        honeypot,
-        idempotencyKey,
-      });
-      if (!result.ok) throw new Error(result.message || result.status);
-      setRef(refNumber);
+      const result = await rpc<{ ok: boolean; reference?: string; error?: string }>(
+        "submit_demo_intake",
+        {
+          p_demo: "freight",
+          p_goal: `${form.mode} · ${form.incoterm}`,
+          p_location: `${form.origin} -> ${form.destination}`,
+          p_name: form.name,
+          p_email: form.email,
+          p_phone: form.phone,
+          p_slot: null,
+          p_source_path: "/live/freight-quote",
+          p_user_agent: typeof navigator === "undefined" ? null : navigator.userAgent,
+        }
+      );
+      if (!result?.ok) throw new Error(result?.error || "submit_failed");
+      setRef(result.reference || refNumber);
       setStatus("sent");
-      setIdempotencyKey(newIdempotencyKey());
     } catch {
       setStatus("error");
       setError("That didn't go through. Please try again, or email Samir@mheax.com.");

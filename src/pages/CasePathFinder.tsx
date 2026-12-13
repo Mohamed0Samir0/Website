@@ -2,7 +2,7 @@ import { useMemo, useState } from "react";
 import { Container } from "../components/ui/Container";
 import { Button } from "../components/ui/Button";
 import { useSeo } from "../lib/seo";
-import { newIdempotencyKey, submitIntake } from "../lib/intake";
+import { rpc } from "../lib/supabase";
 
 type StepKey = "goal" | "stage" | "timing";
 
@@ -106,7 +106,7 @@ export default function CasePathFinder() {
   const [honeypot, setHoneypot] = useState("");
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
   const [error, setError] = useState("");
-  const [idempotencyKey, setIdempotencyKey] = useState(newIdempotencyKey);
+  const [reference, setReference] = useState<string | null>(null);
 
   const current = steps[step];
   const progress = Math.round((step / steps.length) * 100);
@@ -136,6 +136,7 @@ export default function CasePathFinder() {
     setSlot("");
     setStatus("idle");
     setError("");
+    setReference(null);
   };
 
   const submit = async (event: React.FormEvent) => {
@@ -145,26 +146,24 @@ export default function CasePathFinder() {
     setError("");
 
     try {
-      const result = await submitIntake({
-        name,
-        email,
-        phone,
-        message: [
-          "Live demo — immigration case path finder",
-          `Goal: ${answers.goal || "not set"}`,
-          `Stage: ${answers.stage || "not set"}`,
-          `Timing: ${answers.timing || "not set"}`,
-          `Requested slot: ${selectedSlot ? `${selectedSlot.label} at ${selectedSlot.time}` : "not set"}`,
-        ].join(" | "),
-        source: "live-immigration-case-path",
-        pageUrl: typeof window === "undefined" ? null : window.location.href,
-        honeypot,
-        idempotencyKey,
-      });
+      const result = await rpc<{ ok: boolean; reference?: string; slot?: string; error?: string }>(
+        "submit_demo_intake",
+        {
+          p_demo: "immigration-en",
+          p_goal: answers.goal ?? null,
+          p_location: answers.stage ?? null,
+          p_name: name,
+          p_email: email,
+          p_phone: phone,
+          p_slot: selectedSlot ? `${selectedSlot.label} at ${selectedSlot.time}` : null,
+          p_source_path: "/live/immigration-case-path",
+          p_user_agent: typeof navigator === "undefined" ? null : navigator.userAgent,
+        }
+      );
 
-      if (!result.ok) throw new Error(result.message || result.status);
+      if (!result?.ok) throw new Error(result?.error || "submit_failed");
+      setReference(result.reference ?? null);
       setStatus("sent");
-      setIdempotencyKey(newIdempotencyKey());
     } catch {
       setStatus("error");
       setError("That didn't go through. Please try again, or email Samir@mheax.com.");
@@ -308,6 +307,12 @@ export default function CasePathFinder() {
                       </span>{" "}
                       by email within one business day.
                     </p>
+                    {reference && (
+                      <p className="mt-3 text-xs text-[var(--color-paper-dim)]">
+                        Demo only — saved to a demo inbox as{" "}
+                        <span className="font-mono tracking-wider text-[var(--color-gold)]">{reference}</span>.
+                      </p>
+                    )}
                     <button
                       type="button"
                       onClick={restart}
