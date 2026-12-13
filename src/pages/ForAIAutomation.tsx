@@ -4,55 +4,78 @@ import { useSeo } from "../lib/seo";
 
 const systems = [
   {
-    title: "Lead engine",
-    body: "Sourcing, enrichment, verification and scoring. A list that is ready to contact — not a spreadsheet to clean.",
-    items: ["Sourcing", "Enrichment", "Verification", "Scoring"],
+    title: "The list",
+    body: "I find the firms, check every address, and hand you a list you can use. Not a spreadsheet to clean.",
+    items: ["Finding firms", "Checking addresses", "One clean list"],
   },
   {
-    title: "Outreach system",
-    body: "Multiple mailboxes, warm-up, daily caps, sequences and reply classification. The follow-up runs without someone remembering.",
-    items: ["Mailboxes", "Warm-up", "Sequences", "Reply intent"],
+    title: "The follow-up",
+    body: "A few mailboxes, a daily limit on each, and a short sequence that stops the moment someone replies.",
+    items: ["Mailboxes", "Daily limits", "Stops on reply"],
   },
   {
-    title: "Intake routing",
-    body: "A form that asks the right three questions, routes to the right person, and lands on a calendar or a named slot.",
-    items: ["Intake", "Routing", "Calendar", "CRM"],
+    title: "The form",
+    body: "Three questions, one real time on your calendar, and every answer in your email.",
+    items: ["Three questions", "A real time", "Email to you"],
   },
   {
-    title: "Ops & reporting",
-    body: "n8n workflows, dashboards and alerts. One view of what came in, what was answered, and what is stuck.",
-    items: ["n8n", "Dashboards", "Alerts", "Handover"],
+    title: "The alerts",
+    body: "When a reply or a lead arrives, your phone tells you. Nothing sits in an inbox waiting to be found.",
+    items: ["Email", "Telegram", "A daily count"],
   },
 ];
 
 const steps = [
   {
     number: "01",
-    title: "Map the leak",
-    body: "Where does a ready enquiry stop moving? Missed calls, slow replies, a form nobody owns, a list nobody works.",
+    title: "Find the leak",
+    body: "Where does a ready client stop moving? A missed call, a slow reply, a form nobody reads.",
   },
   {
     number: "02",
-    title: "Build the smallest system",
-    body: "One workflow that fixes the highest-cost gap first. No 12-tool stack on day one.",
+    title: "Build one thing",
+    body: "The smallest fix first, on your accounts. Not a 12-tool stack in week one.",
   },
   {
     number: "03",
-    title: "Run it for 30 days",
-    body: "Watch the real traffic, fix the failure points, and add the next workflow only when the first one holds.",
+    title: "Run it 30 days",
+    body: "Watch the real traffic, fix what breaks, and add the next piece only when the first one holds.",
   },
   {
     number: "04",
-    title: "Hand over",
-    body: "You own the accounts, the data and the workflows. Documentation and a walkthrough included.",
+    title: "Hand it over",
+    body: "Your accounts, your data, your workflows. A walkthrough and written notes. If you leave, the system stays.",
+  },
+];
+
+const faqs = [
+  {
+    q: "Do I have to change my CRM?",
+    a: "No. I connect to what you already use, or set up a simple one. Your accounts, not mine.",
+  },
+  {
+    q: "What does it cost?",
+    a: "From $2,500 for a system. The first piece — the page and the form — is $500, and you see it before you pay.",
+  },
+  {
+    q: "How long does it take?",
+    a: "The first piece goes live in 3 days. The full system takes 3 to 5 weeks, one piece at a time.",
+  },
+  {
+    q: "Who owns it?",
+    a: "You do. The accounts, the data and the workflows. No lock-in, no monthly fee from me.",
+  },
+  {
+    q: "What if it breaks?",
+    a: "Alerts tell you before it costs you a lead. I fix it during the 30-day run, then hand over the notes.",
   },
 ];
 
 export default function ForAIAutomation() {
   useSeo({
-    title: "AI & automation for service businesses | M.Heax",
+    title: "AI & automation — the follow-up runs without you | M.Heax",
     description:
-      "Lead sourcing, enrichment, outreach, reply classification, CRM pipelines and intake routing — built on your accounts, handed over with documentation.",
+      "I connect your list, your inbox, your form and your calendar so a ready client gets an answer the same day. From $2,500. Your accounts, your data, handed over.",
     path: "/for-ai-automation",
   });
 
@@ -60,34 +83,41 @@ export default function ForAIAutomation() {
     <div className="pb-28 pt-36 md:pt-44">
       <Container>
         <p className="mb-4 text-xs font-medium uppercase tracking-[0.25em] text-[var(--color-gold)]">
-          AI &amp; automation — for service businesses
+          AI &amp; automation — for service firms
         </p>
         <h1 className="max-w-4xl font-display text-4xl font-medium leading-[1.08] text-balance text-[var(--color-paper)] sm:text-5xl md:text-6xl">
-          The follow-up shouldn't depend on someone remembering.
+          The follow-up runs, even when you are on a call.
         </h1>
         <p className="mt-8 max-w-2xl text-lg leading-relaxed text-[var(--color-paper-dim)] md:text-xl">
-          I build the system behind the site: lead sourcing, outreach, intake routing, CRM pipelines
-          and the workflows that keep them moving. One person, from map to running system.
+          I connect your list, your inbox, your form and your calendar, so a ready client gets an
+          answer the same day. One person builds it, and hands it to you.
+        </p>
+        <p className="mt-4 text-sm font-medium text-[var(--color-gold)]">
+          One missed enquiry costs more than the system.
         </p>
 
         <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center">
-          <Button to="/#contact" variant="primary">Book a free teardown</Button>
-          <Button href="https://rivano.mheax.com/" target="_blank" variant="secondary">See a live intake</Button>
+          <Button to="/engine" variant="primary">
+            See the engine
+          </Button>
+          <Button href="https://rivano.mheax.com/" target="_blank" variant="secondary">
+            Open a live form
+          </Button>
         </div>
 
         <div className="mt-10 flex flex-wrap gap-x-8 gap-y-3 border-t border-[var(--color-line)] pt-6 text-xs font-medium uppercase tracking-[0.18em] text-[var(--color-paper-dim)]">
-          <span>From $2,500 · scoped per system</span>
-          <span>Built on your accounts</span>
-          <span>30-day run</span>
-          <span>Handover included</span>
+          <span>From $2,500</span>
+          <span>Your accounts</span>
+          <span>30 days</span>
+          <span>You own it</span>
         </div>
 
         <section className="mt-24 border-t border-[var(--color-line)] pt-16">
           <p className="mb-4 text-xs font-medium uppercase tracking-[0.25em] text-[var(--color-gold)]">
             What I build
           </p>
-          <h2 className="max-w-3xl font-display text-3xl font-medium leading-[1.15] text-[var(--color-paper)] md:text-4xl">
-            Four systems. One outcome: no ready enquiry goes cold.
+          <h2 className="max-w-3xl font-display text-3xl font-medium leading-[1.15] text-balance text-[var(--color-paper)] md:text-4xl">
+            Four pieces. One result: no ready client goes cold.
           </h2>
           <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2">
             {systems.map((system) => (
@@ -113,8 +143,8 @@ export default function ForAIAutomation() {
           <p className="mb-4 text-xs font-medium uppercase tracking-[0.25em] text-[var(--color-gold)]">
             How it runs
           </p>
-          <h2 className="max-w-3xl font-display text-3xl font-medium leading-[1.15] text-[var(--color-paper)] md:text-4xl">
-            A small system that works beats a big one that doesn't.
+          <h2 className="max-w-3xl font-display text-3xl font-medium leading-[1.15] text-balance text-[var(--color-paper)] md:text-4xl">
+            A small system that works beats a big one that does not.
           </h2>
           <div className="mt-12 flex flex-col">
             {steps.map((step) => (
@@ -139,18 +169,20 @@ export default function ForAIAutomation() {
                 The honest bit
               </p>
               <h2 className="font-display text-3xl font-medium leading-[1.15] text-[var(--color-paper)] md:text-4xl">
-                AI doesn't fix a broken offer.
+                AI does not fix a broken offer.
               </h2>
               <p className="mt-6 text-base leading-relaxed text-[var(--color-paper-dim)] md:text-lg">
-                Automation removes friction from a process that already works. If the offer is unclear
-                or the intake asks the wrong questions, more emails just move the problem faster.
+                Automation removes friction from a process that already works. If the offer is unclear,
+                or the form asks the wrong questions, more emails just move the problem faster.
               </p>
               <p className="mt-4 text-base leading-relaxed text-[var(--color-paper-dim)] md:text-lg">
-                So the first job is the map: where does a ready enquiry stop moving? Then we build the
-                smallest system that fixes it.
+                So the first job is the map: where does a ready client stop moving? Then we build the
+                smallest thing that fixes it.
               </p>
               <div className="mt-8">
-                <Button to="/#contact" variant="primary">Start with the map</Button>
+                <Button to="/for-immigration-law" variant="primary">
+                  Start with the $500 page
+                </Button>
               </div>
             </div>
             <div className="border border-[var(--color-line)] bg-[var(--color-ink-soft)] p-6">
@@ -166,24 +198,42 @@ export default function ForAIAutomation() {
                 ))}
               </ul>
               <p className="mt-6 border-t border-[var(--color-line)] pt-5 text-xs leading-relaxed text-[var(--color-paper-dim)]">
-                No proprietary lock-in. The accounts, data and workflows are yours. If you leave, the
-                system stays.
+                No lock-in. The accounts, data and workflows are yours. If you leave, the system stays.
               </p>
             </div>
           </div>
         </section>
 
+        <section className="mt-24 border-t border-[var(--color-line)] pt-16">
+          <p className="mb-4 text-xs font-medium uppercase tracking-[0.25em] text-[var(--color-gold)]">
+            Questions
+          </p>
+          <h2 className="max-w-3xl font-display text-3xl font-medium leading-[1.15] text-balance text-[var(--color-paper)] md:text-4xl">
+            What people ask before they say yes.
+          </h2>
+          <div className="mt-10 max-w-3xl">
+            {faqs.map((item) => (
+              <details key={item.q} className="group border-t border-[var(--color-line)] py-5 last:border-b">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-6 text-base font-medium text-[var(--color-paper)]">
+                  {item.q}
+                  <span className="text-[var(--color-gold)] transition-transform group-open:rotate-45">+</span>
+                </summary>
+                <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[var(--color-paper-dim)]">{item.a}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+
         <section className="mt-24 border-t border-[var(--color-line)] pt-16 text-center">
           <h2 className="mx-auto max-w-3xl font-display text-3xl font-medium leading-tight text-balance text-[var(--color-paper)] sm:text-4xl md:text-5xl">
-            Where is the ready enquiry going cold?
+            Send your page. I&apos;ll send back the first thing I would change.
           </h2>
           <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-[var(--color-paper-dim)]">
-            Send the URL and one sentence about how enquiries reach you. I'll send back the first
-            bottleneck I would fix.
+            One message. One fix. No charge. If it makes sense, we start with the $500 page.
           </p>
           <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
-            <Button to="/#contact" variant="primary">Get a free teardown</Button>
-            <Button to="/work" variant="secondary">See the work</Button>
+            <Button to="/#contact" variant="primary">Send my page</Button>
+            <Button to="/engine" variant="secondary">See the engine</Button>
           </div>
         </section>
       </Container>

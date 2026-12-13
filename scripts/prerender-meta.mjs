@@ -60,10 +60,10 @@ const routes = {
     image: `${SITE}/images/work/immigration-case-path.jpg`,
   },
   "/for-ai-automation": {
-    title: "AI & automation for service businesses | M.Heax",
+    title: "AI & automation — the follow-up runs without you | M.Heax",
     description:
-      "Lead sourcing, enrichment, outreach, reply classification, CRM pipelines and intake routing — built on your accounts, handed over with documentation.",
-    image: `${SITE}/images/work/immigration-case-path.jpg`,
+      "I connect your list, your inbox, your form and your calendar so a ready client gets an answer the same day. From $2,500. Your accounts, your data, handed over.",
+    image: `${SITE}/images/engine/crm-pipeline.jpg`,
   },
   "/engine": {
     title: "The engine — the system this site runs on | M.Heax",
@@ -78,10 +78,10 @@ const routes = {
     image: `${SITE}/images/work/immigration-case-path.jpg`,
   },
   "/about": {
-    title: "About Mohamed Samir — M.Heax",
+    title: "About Mohamed Samir — one page at a time | M.Heax",
     description:
-      "One person, from research to launch. Conversion copy and strategy, design, build, and the automation behind the page.",
-    image: `${SITE}/images/work/immigration-case-path.jpg`,
+      "I build one page at a time for firms where one client is worth a lot. I write it, build it, and put it live. Based in Cairo, one person, no agency.",
+    image: `${SITE}/images/about/mohamed-samir.jpg`,
   },
   "/manifesto": {
     title: "Manifesto — most sites describe the work | M.Heax",
