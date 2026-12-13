@@ -33,9 +33,9 @@ const included = [
 
 const packages = [
   {
-    name: "The $400 pilot",
-    price: "$400",
-    listPrice: "$400",
+    name: "The $500 pilot",
+    price: "$500",
+    listPrice: "$500",
     duration: "3 days",
     description: "One page, three easy questions, and real times for calls. You see it before you pay.",
     items: [
@@ -100,7 +100,7 @@ const steps = [
   {
     number: "03",
     title: "You look, then pay",
-    body: "Open the link on your phone. If you like it, pay $400. If not, pay nothing.",
+    body: "Open the link on your phone. If you like it, pay $500. If not, pay nothing.",
   },
 ];
 
@@ -127,15 +127,15 @@ const faqs = [
   },
   {
     q: "When do I pay?",
-    a: "After you see the page and say yes. $400. No deposit. Pay by card, Payoneer, Wise or bank transfer.",
+    a: "After you see the page and say yes. $500. No deposit. Pay by card, Payoneer, Wise or bank transfer.",
   },
 ];
 
 export default function Websites() {
   useSeo({
-    title: "Websites — one page, $400, live in 3 days | M.Heax",
+    title: "Websites — one page, $500, live in 3 days | M.Heax",
     description:
-      "One page. Three easy questions. A real time for the call. Live in 3 days for $400. You see it before you pay. If you do not like it, you pay nothing.",
+      "One page. Three easy questions. A real time for the call. Live in 3 days for $500. You see it before you pay. If you do not like it, you pay nothing.",
     path: "/websites",
   });
 
@@ -150,7 +150,7 @@ export default function Websites() {
         </h1>
         <p className="mt-8 max-w-2xl text-lg leading-relaxed text-[var(--color-paper-dim)] md:text-xl">
           I build one page for your firm. Three easy questions. A real time for the call. Live in 3
-          days. $400. You see it first — if you do not like it, you do not pay.
+          days. $500. You see it first — if you do not like it, you do not pay.
         </p>
 
         <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center">
@@ -163,7 +163,7 @@ export default function Websites() {
         </div>
 
         <div className="mt-10 flex flex-wrap gap-x-8 gap-y-3 border-t border-[var(--color-line)] pt-6 text-xs font-medium uppercase tracking-[0.18em] text-[var(--color-paper-dim)]">
-          <span>$400</span>
+          <span>$500</span>
           <span>3 days</span>
           <span>You see it first</span>
           <span>You own it</span>
@@ -213,7 +213,7 @@ export default function Websites() {
           <SectionHeading
             eyebrow="Packages"
             title="Pick the smallest version that does the job."
-            supporting="Start with the $400 pilot — 72 hours, and you see it before you pay. Most projects then move to the 14-Day Page."
+            supporting="Start with the $500 pilot — 72 hours, and you see it before you pay. Most projects then move to the 14-Day Page."
           />
           <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
             {packages.map((pkg) => (
@@ -265,7 +265,7 @@ export default function Websites() {
           </div>
 
           <p className="mt-6 max-w-3xl text-xs leading-relaxed text-[var(--color-paper-dim)]">
-            The $400 price is for the first three firms. After that the page is $1,500.{" "}
+            The $500 price is for the first three firms. After that the page is $1,500.{" "}
             <a
               href="/for-immigration-law"
               className="text-[var(--color-paper)] underline decoration-[var(--color-gold)] underline-offset-4"

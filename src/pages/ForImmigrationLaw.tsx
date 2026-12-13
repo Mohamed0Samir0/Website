@@ -46,7 +46,7 @@ const process = [
   {
     number: "04",
     title: "You say yes or no",
-    body: "If you like it, it goes on your site and you pay $400. If you do not, you pay nothing.",
+    body: "If you like it, it goes on your site and you pay $500. If you do not, you pay nothing.",
   },
   {
     number: "05",
@@ -62,7 +62,7 @@ const faqs = [
   },
   {
     q: "When do I pay?",
-    a: "After you see it and say yes. $400. No deposit. You can pay by card, Payoneer, Wise or bank transfer.",
+    a: "After you see it and say yes. $500. No deposit. You can pay by card, Payoneer, Wise or bank transfer.",
   },
   {
     q: "Does it work with Clio, Lawmatics or my calendar?",
@@ -84,9 +84,9 @@ const faqs = [
 
 export default function ForImmigrationLaw() {
   useSeo({
-    title: "Websites for immigration law firms — the $400 pilot | M.Heax",
+    title: "Websites for immigration law firms — the $500 pilot | M.Heax",
     description:
-      "One page for your immigration firm. Three easy questions. A real time for the call. $400, live in 3 days. You see it before you pay.",
+      "One page for your immigration firm. Three easy questions. A real time for the call. $500, live in 3 days. You see it before you pay.",
     path: "/for-immigration-law",
   });
 
@@ -133,12 +133,14 @@ export default function ForImmigrationLaw() {
           For immigration law firms
         </p>
         <h1 className="max-w-4xl font-display text-4xl font-medium leading-[1.06] text-balance text-[var(--color-paper)] sm:text-5xl md:text-6xl">
-          More calls. One page. $400.
+          More consultations booked. In 3 days. $500.
         </h1>
         <p className="mt-8 max-w-2xl text-lg leading-relaxed text-[var(--color-paper-dim)] md:text-xl">
-          I make one page for your firm. It asks three easy questions. Then it gives the person a
-          real time to talk to you. It goes live in three days. You see it first. If you do not like
-          it, you do not pay.
+          One page for your firm. Three questions, then a real time on your calendar. You see it
+          before you pay.
+        </p>
+        <p className="mt-4 text-sm font-medium text-[var(--color-gold)]">
+          One missed consultation costs more than the page.
         </p>
 
         <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center">
@@ -151,7 +153,7 @@ export default function ForImmigrationLaw() {
         </div>
 
         <div className="mt-10 flex flex-wrap gap-x-8 gap-y-3 border-t border-[var(--color-line)] pt-6 text-xs font-medium uppercase tracking-[0.18em] text-[var(--color-paper-dim)]">
-          <span>$400</span>
+          <span>$500</span>
           <span>3 days</span>
           <span>You see it first</span>
           <span>You own it</span>
@@ -290,7 +292,7 @@ export default function ForImmigrationLaw() {
                 <p className="text-xs font-medium uppercase tracking-[0.18em] text-[var(--color-gold)]">
                   The price
                 </p>
-                <p className="mt-3 font-display text-4xl text-[var(--color-paper)]">$400</p>
+                <p className="mt-3 font-display text-4xl text-[var(--color-paper)]">$500</p>
                 <p className="mt-3 text-sm leading-relaxed text-[var(--color-paper-dim)]">
                   One page. Live in 3 days. You look at it first. If you do not like it, you do not
                   pay.

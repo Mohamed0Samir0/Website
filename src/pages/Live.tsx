@@ -127,7 +127,7 @@ export default function Live() {
               Want this for your firm
             </p>
             <p className="mt-3 max-w-xl text-base leading-relaxed text-[var(--color-paper-dim)]">
-              The immigration offer is one page for $400. It goes live in 3 days. You see it first.
+              The immigration offer is one page for $500. It goes live in 3 days. You see it first.
               If you do not like it, you pay nothing.
             </p>
           </div>

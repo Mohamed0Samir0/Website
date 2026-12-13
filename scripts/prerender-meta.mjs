@@ -20,7 +20,7 @@ const routes = {
   "/": {
     title: "M.Heax — one page that brings you calls, live in 3 days",
     description:
-      "One page. Three easy questions. A real time for the call. Live in 3 days for $400. You see it first — if you do not like it, you pay nothing.",
+      "One page. Three easy questions. A real time for the call. Live in 3 days for $500. You see it first — if you do not like it, you pay nothing.",
     image: DEFAULT_IMAGE,
   },
   "/work": {
@@ -54,9 +54,9 @@ const routes = {
     image: `${SITE}/images/work/freight-quote.jpg`,
   },
   "/for-immigration-law": {
-    title: "Immigration law firms — one page, $400, live in 3 days | M.Heax",
+    title: "Immigration law firms — one page, $500, live in 3 days | M.Heax",
     description:
-      "One page for your immigration firm. Three easy questions. A real time for the call. $400, live in 3 days. You see it before you pay.",
+      "One page for your immigration firm. Three easy questions. A real time for the call. $500, live in 3 days. You see it before you pay.",
     image: `${SITE}/images/work/immigration-case-path.jpg`,
   },
   "/for-ai-automation": {
@@ -72,9 +72,9 @@ const routes = {
     image: `${SITE}/images/work/immigration-case-path.jpg`,
   },
   "/websites": {
-    title: "Websites — one page, $400, live in 3 days | M.Heax",
+    title: "Websites — one page, $500, live in 3 days | M.Heax",
     description:
-      "One page. Three easy questions. A real time for the call. Live in 3 days for $400. You see it before you pay. If you do not like it, you pay nothing.",
+      "One page. Three easy questions. A real time for the call. Live in 3 days for $500. You see it before you pay. If you do not like it, you pay nothing.",
     image: `${SITE}/images/work/immigration-case-path.jpg`,
   },
   "/about": {

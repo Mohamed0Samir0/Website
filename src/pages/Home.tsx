@@ -14,9 +14,9 @@ import { Contact } from "../components/home/Contact";
 
 export default function Home() {
   useSeo({
-    title: "M.Heax — websites, demos & AI automation for firms that sell trust",
+    title: "M.Heax — one page that brings you calls, live in 3 days",
     description:
-      "One page. Three easy questions. A real time for the call. Live in 3 days for $400. You see it first — if you do not like it, you pay nothing.",
+      "One page. Three easy questions. A real time for the call. Live in 3 days for $500. You see it first — if you do not like it, you pay nothing.",
     path: "/",
   });
 
