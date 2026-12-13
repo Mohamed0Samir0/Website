@@ -69,7 +69,7 @@ export function Nav() {
           onClick={() => goToSection("contact")}
           className="hidden rounded-full border border-[var(--color-gold)] px-5 py-2.5 text-sm font-medium text-[var(--color-gold)] transition-colors hover:bg-[var(--color-gold)] hover:text-[var(--color-ink)] md:inline-flex"
         >
-          Start a Project
+          Start my page
         </button>
 
         <button
@@ -104,7 +104,7 @@ export function Nav() {
               onClick={() => goToSection("contact")}
               className="mt-2 inline-flex w-fit rounded-full border border-[var(--color-gold)] px-5 py-2.5 text-sm font-medium text-[var(--color-gold)]"
             >
-              Start a Project
+              Start my page
             </button>
           </div>
         </div>

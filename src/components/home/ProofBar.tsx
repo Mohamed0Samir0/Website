@@ -1,10 +1,10 @@
 import { Container } from "../ui/Container";
 
 const proof = [
-  { value: "4", label: "live demos" },
-  { value: "72h", label: "pilot live" },
+  { value: "$500", label: "one page" },
+  { value: "3 days", label: "start to live" },
   { value: "1 person", label: "no hand-offs" },
-  { value: "3", label: "pilot spots" },
+  { value: "3", label: "firms at this price" },
 ];
 
 export function ProofBar() {

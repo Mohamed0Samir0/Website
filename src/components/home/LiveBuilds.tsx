@@ -89,9 +89,9 @@ export function LiveBuilds() {
       <Container>
         <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-end">
           <SectionHeading
-            eyebrow="Demos"
-            title="Click the intake, not a screenshot."
-            supporting="Four live demos: an immigration intake in English and Arabic, a freight quote flow, and a boutique hotel booking path. Same process — research, copy, design, QA, launch."
+            eyebrow="Try it"
+            title="Click it. Pick a time. Get a reference."
+            supporting="This is the page you get. Four versions: immigration in English and Arabic, a freight quote, and a hotel booking. No video, no screenshot — the thing itself."
           />
           <p className="shrink-0 text-[11px] uppercase tracking-[0.18em] text-[var(--color-paper-dim)]">
             4 live demos
@@ -99,8 +99,8 @@ export function LiveBuilds() {
         </div>
 
         <p className="mt-6 max-w-3xl text-xs leading-relaxed text-[var(--color-paper-dim)]">
-          All four demos are live and clickable. Each one is the same build system applied to a
-          different decision: a consultation, a quote, or a booking.
+          All four work. Click one, answer three questions, pick a time. You get a reference number
+          at the end. That is the whole page.
         </p>
 
         <div className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2">

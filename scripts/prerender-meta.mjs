@@ -20,7 +20,7 @@ const routes = {
   "/": {
     title: "M.Heax — one page that brings you calls, live in 3 days",
     description:
-      "One page. Three easy questions. A real time for the call. Live in 3 days for $500. You see it first — if you do not like it, you pay nothing.",
+      "The 9pm client books a call — not another firm. One page, three questions, a real time on your calendar. Live in 3 days. $500. You see it first.",
     image: DEFAULT_IMAGE,
   },
   "/work": {

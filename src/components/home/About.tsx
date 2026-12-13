@@ -21,20 +21,12 @@ export function About() {
               Mohamed Samir
             </h2>
             <p className="mt-2 text-base text-[var(--color-paper-dim)]">
-              Conversion Copywriter &amp; Creative Strategist
+              One page at a time. Based in Cairo.
             </p>
 
             <div className="mt-8 flex flex-col gap-3">
               <a href="mailto:Samir@mheax.com" className="text-sm text-[var(--color-paper)] hover:text-[var(--color-gold)]">
                 Samir@mheax.com
-              </a>
-              <a
-                href="https://www.linkedin.com/in/mohamed-samir-52bb5928b/"
-                target="_blank"
-                rel="noreferrer"
-                className="text-sm text-[var(--color-paper)] hover:text-[var(--color-gold)]"
-              >
-                LinkedIn
               </a>
             </div>
 
@@ -49,22 +41,19 @@ export function About() {
           </div>
 
           <div className="space-y-6 text-lg leading-relaxed text-[var(--color-paper-dim)] md:text-xl">
-            <p>I'm Samir, an independent conversion copywriter and creative strategist.</p>
+            <p>I&apos;m Samir. I build one page at a time for immigration firms.</p>
             <p>
-              I work on paid ads, landing pages, email, and conversion-focused websites — combining
-              customer research, direct-response copy, and creative thinking to make marketing
-              clearer and easier to act on.
+              Before this, I spent years in customer experience and travel operations. I watched
+              people give up on a form, a queue, a phone tree. That is where I learned where a client
+              leaves — long before a designer sees the page.
             </p>
             <p>
-              When the idea needs more than copy alone, I also develop creative concepts and visual
-              direction to help communicate the message.
+              Now I do one thing: one page, three questions, a real time on your calendar. I write
+              it, build it, and put it live. You talk to me, not an account manager.
             </p>
-            <p>
-              My approach is simple: understand the customer, find the strongest insight, build the
-              right angle, and turn it into clear communication.
-            </p>
+            <p>I work from Cairo. You get answers before your morning.</p>
             <p className="border-l-2 border-[var(--color-gold)] pl-5 text-base font-medium uppercase tracking-[0.05em] text-[var(--color-paper)] md:text-lg">
-              Copy first. Strategy always. Visuals when they help sell the idea.
+              One page. One person. No agency.
             </p>
           </div>
         </div>

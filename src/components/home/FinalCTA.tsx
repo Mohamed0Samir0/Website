@@ -7,19 +7,21 @@ export function FinalCTA() {
       <Container>
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="font-display text-3xl font-medium leading-tight text-balance text-[var(--color-paper)] sm:text-4xl md:text-5xl">
-            Have a product worth explaining?
+            Send your page. I will send back the first thing I would change.
           </h2>
           <p className="mt-6 text-lg leading-relaxed text-[var(--color-paper-dim)] md:text-xl">
-            Let's make the message clearer, the idea stronger, and the path to action easier.
+            One message. One fix. No charge. If it makes sense, the page is $500 and live in 3 days.
           </p>
           <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
             <Button
               variant="primary"
               onClick={() => document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" })}
             >
-              Start a Project
+              Send my page
             </Button>
-            <Button to="/work" variant="secondary">View My Work</Button>
+            <Button to="/live" variant="secondary">
+              See a demo first
+            </Button>
           </div>
         </div>
       </Container>

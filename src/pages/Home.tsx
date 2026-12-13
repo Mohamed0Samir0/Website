@@ -1,22 +1,22 @@
 import { Hero } from "../components/home/Hero";
-import { useSeo } from "../lib/seo";
 import { ProofBar } from "../components/home/ProofBar";
-import { ClientStories } from "../components/home/ClientStories";
+import { ForWhom } from "../components/home/ForWhom";
+import { Signs } from "../components/home/Signs";
 import { LiveBuilds } from "../components/home/LiveBuilds";
-import { FieldNotes } from "../components/home/FieldNotes";
 import { Packages } from "../components/home/Packages";
-import { WhatIDo } from "../components/home/WhatIDo";
 import { HowIWork } from "../components/home/HowIWork";
 import { About } from "../components/home/About";
-import { BehindMHeax } from "../components/home/BehindMHeax";
+import { FieldNotes } from "../components/home/FieldNotes";
+import { Faq } from "../components/home/Faq";
 import { FinalCTA } from "../components/home/FinalCTA";
 import { Contact } from "../components/home/Contact";
+import { useSeo } from "../lib/seo";
 
 export default function Home() {
   useSeo({
     title: "M.Heax — one page that brings you calls, live in 3 days",
     description:
-      "One page. Three easy questions. A real time for the call. Live in 3 days for $500. You see it first — if you do not like it, you pay nothing.",
+      "The 9pm client books a call — not another firm. One page, three questions, a real time on your calendar. Live in 3 days. $500. You see it first.",
     path: "/",
   });
 
@@ -24,14 +24,14 @@ export default function Home() {
     <>
       <Hero />
       <ProofBar />
-      <ClientStories />
+      <ForWhom />
+      <Signs />
       <LiveBuilds />
-      <FieldNotes />
       <Packages />
-      <WhatIDo />
       <HowIWork />
       <About />
-      <BehindMHeax />
+      <FieldNotes />
+      <Faq />
       <FinalCTA />
       <Contact />
     </>

@@ -35,7 +35,7 @@ export function Hero() {
               variant="primary"
               onClick={() => document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" })}
             >
-              Start the $500 pilot
+              Start my page
             </Button>
             <Button to="/work" variant="secondary">View the work</Button>
           </div>
@@ -49,7 +49,7 @@ export function Hero() {
           </a>
 
           <p className="mt-10 text-sm font-medium uppercase tracking-[0.2em] text-[var(--color-paper-dim)]">
-            Copy, design, build, automation. One person.
+            One page. Three days. One price.
           </p>
         </div>
       </Container>

@@ -9,7 +9,8 @@ export function Footer() {
           <div className="max-w-sm">
             <img src="/images/brand/logo-paper.png" alt="M.Heax" className="h-7 w-auto" />
             <p className="mt-4 text-sm leading-relaxed text-[var(--color-paper-dim)]">
-              Websites, product demos, and AI automation for high-ticket businesses. One person.
+              One page for immigration firms. Three questions, a real time on your calendar. Live in
+              3 days.
             </p>
           </div>
 
@@ -38,7 +39,7 @@ export function Footer() {
 
         <div className="mt-14 flex flex-col-reverse items-start justify-between gap-4 border-t border-[var(--color-line)] pt-6 text-xs text-[var(--color-paper-dim)] md:flex-row md:items-center">
           <p>© M.Heax</p>
-          <p>Websites that turn attention into booked jobs.</p>
+          <p>One page. One person. Three days.</p>
         </div>
       </Container>
     </footer>
