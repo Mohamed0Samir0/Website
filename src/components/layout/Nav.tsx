@@ -42,6 +42,10 @@ export function Nav() {
         scrolled ? "bg-[var(--color-ink)]/90 backdrop-blur-md border-b border-[var(--color-line)]" : "bg-transparent"
       )}
     >
+      <div className="border-b border-[var(--color-line)] bg-[var(--color-ink-soft)] py-2 text-center text-[11px] tracking-[0.06em] text-[var(--color-paper-dim)]">
+        You see the page before you pay.
+      </div>
+
       <div className="mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-5 md:px-10">
         <Link to="/" className="flex items-center" aria-label="M.Heax home">
           <img src="/images/brand/logo-paper.png" alt="M.Heax" className="h-6 w-auto sm:h-7" />

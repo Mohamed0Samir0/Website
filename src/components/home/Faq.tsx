@@ -7,6 +7,10 @@ const faqs = [
     a: "You do not pay. I send a link first. Open it on your phone. If it is not right, say no.",
   },
   {
+    q: "Do I get the page before I pay?",
+    a: "You see it on a preview link on my server. It moves to your domain, and the files become yours, when you pay.",
+  },
+  {
     q: "How fast is it?",
     a: "Three days from when I have your logo and one sentence about your firm.",
   },

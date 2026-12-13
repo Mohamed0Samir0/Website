@@ -61,6 +61,10 @@ const faqs = [
     a: "You do not pay. I send you a link first. Open it. Show your team. If it is not right, say no. That is the end of it.",
   },
   {
+    q: "Do I get the page before I pay?",
+    a: "You see it on a preview link on my server. It moves to your domain, and the files become yours, when you pay.",
+  },
+  {
     q: "When do I pay?",
     a: "After you see it and say yes. $500. No deposit. You can pay by card, Payoneer, Wise or bank transfer.",
   },
