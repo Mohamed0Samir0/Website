@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { Container } from "../components/ui/Container";
 import { useSeo } from "../lib/seo";
+import { rpc } from "../lib/supabase";
 
 type Goal = "family" | "employment" | "removal" | "humanitarian";
 type Where = "inside" | "outside" | "unsure";
@@ -50,10 +51,40 @@ export default function ArabicIntake() {
   const [phone, setPhone] = useState("");
   const [email, setEmail] = useState("");
   const [slot, setSlot] = useState<string | null>(null);
+  const [submitting, setSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
+  const [reference, setReference] = useState<string | null>(null);
 
   const consultation = useMemo(() => (goal ? consultations[goal] : null), [goal]);
   const chosenSlot = useMemo(() => slots.find((s) => s.id === slot) ?? null, [slot]);
-  const canContinue = step === 1 ? !!goal : step === 2 ? !!where : false;
+
+  const submit = async () => {
+    setSubmitting(true);
+    setSubmitError(null);
+    try {
+      const res = await rpc<{ ok: boolean; reference?: string; slot?: string; error?: string }>(
+        "submit_demo_intake",
+        {
+          p_demo: "arabic",
+          p_goal: goal,
+          p_location: where,
+          p_name: name,
+          p_email: email || null,
+          p_phone: phone,
+          p_slot: chosenSlot?.label ?? null,
+          p_source_path: "/live/arabic-intake",
+          p_user_agent: typeof navigator === "undefined" ? null : navigator.userAgent,
+        }
+      );
+      if (!res?.ok) throw new Error(res?.error || "submit_failed");
+      setReference(res.reference ?? null);
+      setStep(5);
+    } catch {
+      setSubmitError("مش قادر أبعت الطلب دلوقتي. جرّب تاني بعد لحظة.");
+    } finally {
+      setSubmitting(false);
+    }
+  };
 
   const reset = () => {
     setStep(1);
@@ -63,6 +94,8 @@ export default function ArabicIntake() {
     setPhone("");
     setEmail("");
     setSlot(null);
+    setReference(null);
+    setSubmitError(null);
   };
 
   return (
@@ -296,6 +329,14 @@ export default function ArabicIntake() {
                     </span>{" "}
                     {phone || "—"}
                   </p>
+                  {reference && (
+                    <p>
+                      <span className="text-[var(--color-paper)]">رقم الطلب:</span>{" "}
+                      <span dir="ltr" className="font-mono tracking-wider text-[var(--color-gold)]">
+                        {reference}
+                      </span>
+                    </p>
+                  )}
                 </div>
                 <p className="mt-5 text-sm leading-relaxed text-[var(--color-paper-dim)]">
                   هنبعتلك تأكيد على واتساب، وقبل المعاد بيوم تذكير. لو محتاج تغيّر المعاد، ردّ على
@@ -311,17 +352,40 @@ export default function ArabicIntake() {
             )}
 
             {step <= 4 && (
-              <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-[var(--color-line)] pt-6">
-                <p className="text-[11px] leading-relaxed text-[var(--color-paper-dim)]">
-                  ديمو فقط — مفيش بيانات بتتبعت ولا معاد بيتحجز.
-                </p>
-                <button
-                  disabled={step === 3 ? !name.trim() || !phone.trim() : !canContinue}
-                  onClick={() => setStep((step + 1) as 2 | 3 | 4 | 5)}
-                  className="inline-flex items-center gap-2 rounded-full bg-[var(--color-gold)] px-6 py-3 text-sm font-medium text-[var(--color-ink)] transition-colors hover:bg-[var(--color-gold-soft)] disabled:cursor-not-allowed disabled:opacity-40"
-                >
-                  {step === 3 ? "اعرض المعادي" : step === 4 ? "أكّد المعاد" : "كمّل"}
-                </button>
+              <div className="mt-8 border-t border-[var(--color-line)] pt-6">
+                {submitError && (
+                  <p className="mb-4 text-xs text-[#e3a17a]">{submitError}</p>
+                )}
+                <div className="flex flex-wrap items-center justify-between gap-4">
+                  <p className="text-[11px] leading-relaxed text-[var(--color-paper-dim)]">
+                    ديمو فقط — الطلب بيتحفظ في صندوق ديمو وبيوصل للمكتب، ومفيش معاد بيتحجز فعلاً.
+                  </p>
+                  <button
+                    disabled={
+                      submitting ||
+                      (step === 1 && !goal) ||
+                      (step === 2 && !where) ||
+                      (step === 3 && (!name.trim() || !phone.trim())) ||
+                      (step === 4 && !slot)
+                    }
+                    onClick={() => {
+                      if (step === 4) {
+                        void submit();
+                        return;
+                      }
+                      setStep((step + 1) as 2 | 3 | 4 | 5);
+                    }}
+                    className="inline-flex items-center gap-2 rounded-full bg-[var(--color-gold)] px-6 py-3 text-sm font-medium text-[var(--color-ink)] transition-colors hover:bg-[var(--color-gold-soft)] disabled:cursor-not-allowed disabled:opacity-40"
+                  >
+                    {step === 3
+                      ? "اعرض المعادي"
+                      : step === 4
+                        ? submitting
+                          ? "بيتبعت…"
+                          : "أكّد المعاد"
+                        : "كمّل"}
+                  </button>
+                </div>
               </div>
             )}
           </div>

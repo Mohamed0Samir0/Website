@@ -18,9 +18,9 @@ const DIST = path.resolve("dist");
 
 const routes = {
   "/": {
-    title: "M.Heax — Websites, product demos & AI automation",
+    title: "M.Heax — websites, demos & AI automation for firms that sell trust",
     description:
-      "Independent studio. Conversion websites, working product demos, and the AI/automation systems behind them. One page live in 14 days. Founding rate for the first two immigration firms.",
+      "One page, a three-question intake and a booking slot — live in 72 hours for $400. You see it on staging before you pay. Websites and automation for immigration firms.",
     image: DEFAULT_IMAGE,
   },
   "/work": {
@@ -54,9 +54,9 @@ const routes = {
     image: `${SITE}/images/work/freight-quote.jpg`,
   },
   "/for-immigration-law": {
-    title: "Websites for immigration law firms — booked consultations | M.Heax",
+    title: "Websites for immigration law firms — the $400 pilot | M.Heax",
     description:
-      "One page, one three-question intake, one real consultation slot. Live in 14 days or you do not pay the balance. Founding rate for the first two firms.",
+      "One page, one three-question intake, one real consultation slot — live in 72 hours for $400. You see it on staging before you pay. First three firms.",
     image: `${SITE}/images/work/immigration-case-path.jpg`,
   },
   "/for-ai-automation": {
@@ -72,9 +72,9 @@ const routes = {
     image: `${SITE}/images/work/immigration-case-path.jpg`,
   },
   "/websites": {
-    title: "Websites — fixed price, fixed date, one person | M.Heax",
+    title: "Websites — the $400 pilot, then the 14-day page | M.Heax",
     description:
-      "The 14-Day Page, the Growth website and custom builds. Conversion copy, design, build and launch by one person. From $1,500.",
+      "Start with a $400, 72-hour pilot: one page, a three-question intake and a booking slot. You see it before you pay. Then the 14-Day Page or the full site.",
     image: `${SITE}/images/work/immigration-case-path.jpg`,
   },
   "/about": {

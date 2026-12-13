@@ -82,9 +82,9 @@ const faqs = [
 
 export default function ForImmigrationLaw() {
   useSeo({
-    title: "Websites for immigration law firms — booked consultations | M.Heax",
+    title: "Websites for immigration law firms — the $400 pilot | M.Heax",
     description:
-      "One page, one three-question intake, one real consultation slot. Live in 14 days or you do not pay the balance. Founding rate for the first two firms.",
+      "One page, one three-question intake, one real consultation slot — live in 72 hours for $400. You see it on staging before you pay. First three firms.",
     path: "/for-immigration-law",
   });
 
@@ -292,6 +292,17 @@ export default function ForImmigrationLaw() {
                   If the page is not live within 14 days of the kickoff call, the balance is waived.
                   I take four builds a month so the date holds. No case-count promises — that depends
                   on your search demand.
+                </p>
+              </div>
+
+              <div className="mt-6 border border-[var(--color-line)] p-5">
+                <p className="text-xs font-medium uppercase tracking-[0.18em] text-[var(--color-gold)]">
+                  Start with the pilot
+                </p>
+                <p className="mt-2 text-sm leading-relaxed text-[var(--color-paper-dim)]">
+                  <span className="font-display text-2xl text-[var(--color-paper)]">$400</span> · 72
+                  hours · one page + the three-question intake + a booking slot. You see it on
+                  staging before you pay. First three firms only.
                 </p>
               </div>
 

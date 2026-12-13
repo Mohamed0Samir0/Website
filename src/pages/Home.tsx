@@ -14,9 +14,9 @@ import { Contact } from "../components/home/Contact";
 
 export default function Home() {
   useSeo({
-    title: "M.Heax — Websites, product demos & AI automation",
+    title: "M.Heax — websites, demos & AI automation for firms that sell trust",
     description:
-      "Independent studio. Conversion websites, working product demos, and the AI/automation systems behind them. One page live in 14 days. Founding rate for the first two immigration firms.",
+      "One page, a three-question intake and a booking slot — live in 72 hours for $400. You see it on staging before you pay. Websites and automation for immigration firms.",
     path: "/",
   });
 

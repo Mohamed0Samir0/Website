@@ -34,8 +34,24 @@ const included = [
 
 const packages = [
   {
+    name: "The 72-Hour Pilot",
+    price: "$400",
+    listPrice: "$400",
+    duration: "72 hours",
+    description: "One page, one three-question intake, one booking link. You see it on staging before you pay.",
+    items: [
+      "One page, written and built",
+      "3-question intake with routing",
+      "Booking link or a named slot",
+      "Wired to a demo inbox",
+      "First three firms only",
+    ],
+    featured: false,
+    pilot: true,
+  },
+  {
     name: "The 14-Day Page",
-    price: "From $1,500",
+    price: "$1,500",
     listPrice: "$1,500",
     duration: "14 days, guaranteed",
     description: "One page, one form, one action: a booked call, estimate, or consultation.",
@@ -43,29 +59,32 @@ const packages = [
       "1 page + booking / estimate form",
       "Conversion copy — research + positioning",
       "Design, build, launch — you own it",
-      "Bonus: Google Business Profile cleanup",
+      "Analytics + lead alerts",
       "Bonus: 3 months of copy updates",
       "30-day conversion review",
     ],
     featured: true,
+    pilot: false,
   },
   {
     name: "Growth website",
-    price: "From $2,500",
+    price: "$2,500",
     listPrice: "$2,500",
     duration: "2–3 weeks",
     description: "The full site: 5–7 pages, copy, design, build, and a clear path to enquiry.",
     items: ["5–7 pages", "Conversion copy", "Design + build", "Booking / estimate form", "SEO basics + analytics", "30 days support"],
     featured: false,
+    pilot: false,
   },
   {
     name: "Custom",
-    price: "From $4,000",
+    price: "$4,000",
     listPrice: "$4,000",
     duration: "3–5 weeks",
     description: "For a web app, a multi-location site, or a booking flow that needs real engineering.",
     items: ["Custom scope", "React / Next.js", "Integrations", "Auth / dashboards", "Scoped per project"],
     featured: false,
+    pilot: false,
   },
 ];
 
@@ -126,9 +145,9 @@ const faqs = [
 
 export default function Websites() {
   useSeo({
-    title: "Websites — fixed price, fixed date, one person | M.Heax",
+    title: "Websites — the $400 pilot, then the 14-day page | M.Heax",
     description:
-      "The 14-Day Page, the Growth website and custom builds. Conversion copy, design, build and launch by one person. From $1,500.",
+      "Start with a $400, 72-hour pilot: one page, a three-question intake and a booking slot. You see it before you pay. Then the 14-Day Page or the full site.",
     path: "/websites",
   });
 
@@ -205,21 +224,21 @@ export default function Websites() {
           <SectionHeading
             eyebrow="Packages"
             title="Pick the smallest version that does the job."
-            supporting="Most projects start with the 14-Day Booking Page. If you need the full site, the Growth website is the next step."
+            supporting="Start with the $400 pilot — 72 hours, and you see it before you pay. Most projects then move to the 14-Day Page."
           />
-          <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">
+          <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
             {packages.map((pkg) => (
               <div
                 key={pkg.name}
                 className={`flex flex-col border p-6 ${
-                  pkg.featured
+                  pkg.featured || pkg.pilot
                     ? "border-[var(--color-gold)] bg-[var(--color-ink-soft)]"
                     : "border-[var(--color-line)]"
                 }`}
               >
-                {pkg.featured && (
+                {(pkg.featured || pkg.pilot) && (
                   <span className="mb-4 w-fit rounded-full bg-[var(--color-gold)] px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-[var(--color-ink)]">
-                    Most popular
+                    {pkg.pilot ? "Start here" : "Most popular"}
                   </span>
                 )}
                 <h3 className="font-display text-2xl font-medium text-[var(--color-paper)]">{pkg.name}</h3>

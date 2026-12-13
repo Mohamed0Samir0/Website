@@ -2,9 +2,9 @@ import { Container } from "../ui/Container";
 
 const proof = [
   { value: "4", label: "live demos" },
-  { value: "14 days", label: "or you don't pay" },
+  { value: "72h", label: "pilot live" },
   { value: "1 person", label: "no hand-offs" },
-  { value: "2", label: "founding spots" },
+  { value: "3", label: "pilot spots" },
 ];
 
 export function ProofBar() {
